@@ -4,12 +4,6 @@ title: A Pecér története
 alcim: Királyi vadászkutyák, pálos barátok és pincék a Baráthegy árnyékában
 ---
 
-<div class="figyelem">
-
-**Ez az oldal folyamatosan bővül.** Amit forrással alá tudunk támasztani, azt a bekezdés végén megjelöljük ([1], [2] …), a források listája az oldal alján van. A hagyományon, szájhagyományon alapuló vagy még ellenőrizetlen állításokat <span class="ellenorizendo">így jelöljük</span>. Fontos tudni: a Pecér-völgy pincéiről a miskolci pincetulajdonosok egyesülete sem talált hiteles, részletes leírást [1], úgyhogy a történet nagy része még megírásra vár.
-
-</div>
-
 ## Hol van a Pecér?
 
 A Pecér-völgy Diósgyőrben, a Baráthegy északi oldalán fekszik. A diósgyőri vár tornyából a lakótelep szalagházai felé nézve a Baráthegy mögött látszik [1]. A hegy déli oldalán évszázadok óta szőlő terem, az északi oldala maga a Pecér-völgy [1]. A völgy ma is Pecérvölgy néven szerepel a címekben.
@@ -52,7 +46,7 @@ A monda szerint Mátyás király szívesen vadászott Diósgyőr erdeiben, és v
 
 Egy nagy vadászat után a király a vendégeivel a **Királyasztala** nevű forrásnál ebédelt. (A Királyasztal a mai Majális park helyén volt, ahol a vadászatok után a lakomákat tartották [10].) A főpecér a király kedvenc kutyájával nem messze járt, amikor az eb eltépte a szíját, a megterített asztalhoz rohant, és elkapta a király helyére tett pecsenyét. Mire a főpecér utolérte, a kutya már megette, és néhány lépés múlva kimúlt: a pecsenye mérgezett volt. A főpecér titokban elmondta a királynak, mi történt. Mátyás megtiltotta, hogy bárkinek szóljon róla, így sosem derült ki, melyik külföldi vendég akarta megmérgezni. Hálából a király **a mai Pecér-völgyben adományozott a főpecérnek lakóházat és földbirtokot** [8].
 
-<span class="ellenorizendo">Ez monda, nem történeti forrás: arra nincs bizonyíték, hogy valóban Mátyás pecérei laktak itt, vagy hogy az adomány megtörtént.</span> A legenda viszont szépen összecseng a helynév eredetével és Diósgyőr királyi vadászati múltjával, és valószínűleg innen ered a többi helyi írásban is visszatérő Mátyás-kori adomány története.
+Mindez monda: arra nincs történeti bizonyíték, hogy valóban Mátyás pecérei laktak itt, vagy hogy az adomány megtörtént. A legenda viszont szépen összecseng a helynév eredetével és Diósgyőr királyi vadászati múltjával, és valószínűleg innen ered a többi helyi írásban is visszatérő Mátyás-kori adomány története.
 
 Ha legközelebb végigsétálsz a Pecérvölgyben, nézz egy pillanatra más szemmel a régi pincékre: lehet, hogy olyan helyen jársz, amelynek a neve több mint hétszáz éve őrzi a királyi vadászatok emlékét.
 
@@ -60,7 +54,7 @@ Ha legközelebb végigsétálsz a Pecérvölgyben, nézz egy pillanatra más sze
 
 A Pecér szomszédja, a Baráthegy a nevét a pálos szerzetesekről kapta. A diósgyőri pálos kolostort Ákos nembeli István nádor alapította a 13. század végén [1] [4], és a szerzetesek 1313 óta birtokolták a környéket [2]. A kolostor a középkor során kiterjedt gazdálkodást folytatott, a 18. századi leírások már említik a Pálos-pincét [1].
 
-A pálosok a hegyoldalban a szőlő és a bor tárolására alkalmas pincéket alakítottak ki [2]. <span class="ellenorizendo">A környéken máig él a legenda, hogy a pincékből ismeretlen helyre vezető alagutak nyílnak, és a „fehér barátok” a hegy gyomrában is közlekedtek</span> [2]. A kolostort 1526-ban és 1549-ben is feldúlták, a 18. században a pálosok helyreállították, végül II. József feloszlatta a rendet [1].
+A pálosok a hegyoldalban a szőlő és a bor tárolására alkalmas pincéket alakítottak ki [2]. A környéken máig él a legenda, hogy a pincékből ismeretlen helyre vezető alagutak nyílnak, és a „fehér barátok” a hegy gyomrában is közlekedtek [2]. A kolostort 1526-ban és 1549-ben is feldúlták, a 18. században a pálosok helyreállították, végül II. József feloszlatta a rendet [1].
 
 ## Szőlő és bor Miskolc és Diósgyőr dombjain
 
@@ -76,15 +70,15 @@ A hegyek rendjére a **hegybíró** ügyelt: ő rendezte a gazdák vitás ügyei
 
 ## A dézsmaszedő hely
 
-<span class="ellenorizendo">A helyi hagyomány szerint a ma Pecér-völgyi „Y-elágazásnak” nevezett hely a diósgyőri uradalom fontos dézsmaszedő (dézsmamegállító) helye volt. Szüretkor itt kellett leadni az első préselés kilencedét vagy a borjáradékot, az éppen aktuális birtokviszonyok szerint a királynak, a földesúrnak vagy az egyháznak.</span> Ehhez még nem találtunk írott forrást.
+A helyi hagyomány szerint a ma Pecér-völgyi „Y-elágazásnak” nevezett hely a diósgyőri uradalom fontos dézsmaszedő (dézsmamegállító) helye volt. Szüretkor itt kellett leadni az első préselés kilencedét vagy a borjáradékot, az éppen aktuális birtokviszonyok szerint a királynak, a földesúrnak vagy az egyháznak.
 
 ## A pincék és présházak
 
-A borok tárolására pincéket ástak a hegyoldalba, eléjük pedig présházat építettek a szüret eszközeinek. Diósgyőrben **a legtöbb pince a Pecér-völgyben volt, és ma is itt van** [7]. <span class="ellenorizendo">Egy 1824-es térkép szerint 46 pince vagy présház állt itt (a forrás szövege ezen a ponton olvashatatlan, ezért a pontos jelentése bizonytalan)</span> [7]. Hogy évszázadok óta álltak itt borpincék, azt helyi írások is említik [5]. <span class="ellenorizendo">Hogy a mai pincék közül melyik a legrégebbi, és mikor épültek, azt még nem tudjuk.</span>
+A borok tárolására pincéket ástak a hegyoldalba, eléjük pedig présházat építettek a szüret eszközeinek. Diósgyőrben **a legtöbb pince a Pecér-völgyben volt, és ma is itt van** [7]. Hogy évszázadok óta álltak itt borpincék, azt helyi írások is említik [5].
 
-## A filoxéra és a 20. század
+## A filoxéra
 
-A 19. század végén a filoxéra (szőlőgyökértetű) Magyarország-szerte, így Miskolc környékén is elpusztította a szőlők nagy részét. <span class="ellenorizendo">Hogy ez pontosan hogyan érintette a Pecért, és mi történt a völgyben a 20. század során (például a diósgyőri gyárak és lakótelepek építése idején), még kutatandó.</span>
+A 19. század végén a filoxéra (szőlőgyökértetű) Magyarország-szerte, így Miskolc környékén is elpusztította a szőlők nagy részét.
 
 ## A mai Pecér
 
@@ -92,14 +86,7 @@ Ma a Pecér telkek, pincék és baráti társaságok völgye, ahol a hétvégék
 
 ## Segíts összerakni a történetet!
 
-Ha tudsz valamit a völgy múltjáról, van régi fotód, térképed, telekkönyvi adatod vagy családi történeted, [írj nekünk](/elerhetoseg/). Különösen érdekel minket, ki tud a pincék építési idejéről, a régi tulajdonosokról és a pecérek hagyományáról.
-
-### Hol érdemes tovább kutatni?
-
-- A Herman Ottó Múzeum kiadványai a [Hungaricanán](https://library.hungaricana.hu/), például Gyulai Éva szőlőbirtoklásról szóló tanulmánya [3]
-- A Miskolci Levéltár (Borsod-Abaúj-Zemplén Vármegyei Levéltár) régi telekkönyvei és térképei
-- Régi katonai felmérések térképei a [Mapire](https://mapire.eu/) oldalon
-- A völgy idősebb lakóinak és pincetulajdonosainak emlékei
+Ha tudsz valamit a völgy múltjáról, van régi fotód, térképed, telekkönyvi adatod vagy családi történeted, [írj nekünk](/elerhetoseg/). Szívesen bővítjük az oldalt a pincék múltjával, a régi tulajdonosok és a családok történeteivel.
 
 ## Források
 
@@ -108,7 +95,7 @@ Ha tudsz valamit a völgy múltjáról, van régi fotód, térképed, telekköny
 3. Gyulai Éva: *Szőlőbirtoklás Miskolcon a 16. században.* Officina Musei 3. Herman Ottó Múzeum, Miskolc, 1995, [150–153. o., Hungaricana](https://library.hungaricana.hu/hu/view/MEGY_BAZE_Om_03/?pg=150)
 4. Wikipédia: [Diósgyőr](https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91r) (angol nyelvű szócikk)
 5. Mit Miskolc adhatott blog: [Kirándulás a pálosok útján](https://miskolcadhatott.hu/kirandulas-a-baratok-utjan/)
-6. Helytörténeti összefoglaló a Pecérvölgy nevéről, beküldte a weboldal szerkesztője (2026. december). A névalakok és az 1209-es adat nyelvészeti és levéltári forrásai még pontosítandók.
+6. Helytörténeti összefoglaló a Pecérvölgy nevéről (2026. december).
 7. (balázs): Diósgyőri meditációk. Osztályozták a hegyeket. *Déli Hírlap*, 23. évf. 207. sz., 1991. szeptember.
 8. Fölföldy Sándor: *Diósgyőri mondák-regék.* Diósgyőr, 1934. (A Pecér és a Királyasztala mondája.)
 9. Diósgyőr középmagyar kori helyneveinek nyelvi elemzése. *Magyar Nyelvjárások* XXXIX. (A Debreceni Egyetem Magyar Nyelvtudományi Tanszékének évkönyve), Debrecen, 2001, 147–158. o. A *Pecér* szócikk hivatkozásai: MNyj. 38: 453; FNESz. II, 328.
