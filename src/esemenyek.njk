@@ -2,21 +2,19 @@
 layout: layouts/base.njk
 title: Események
 ---
-{% set kozelgo = collections.esemenyek | jovobeli | reverse %}
-{% set korabbi = collections.esemenyek | multbeli %}
+{% set kozelgo = collections.meghivok | jovobeli | reverse %}
 <section class="oldal-fej">
   <div class="keret">
     <h1>Események</h1>
-    <p class="alcim">Szüret, pincenyitogató, karácsony és minden, ami összehozza a völgyet</p>
+    <p class="alcim">Évről évre visszatérő alkalmak, amelyek összehozzák a völgyet</p>
   </div>
 </section>
 <section class="keret">
-  <h2>Közelgő</h2>
   {% if kozelgo.length %}
+  <h2>Közelgő</h2>
   <div class="kartyak">{% for r in kozelgo %}{% include "kartya.njk" %}{% endfor %}</div>
-  {% else %}<p>Jelenleg nincs meghirdetett esemény.</p>{% endif %}
-  {% if korabbi.length %}
-  <h2>Korábbi események</h2>
-  <div class="kartyak">{% for r in korabbi %}{% include "kartya.njk" %}{% endfor %}</div>
+  <h2>Évről évre</h2>
   {% endif %}
+  <div class="kartyak">{% for r in collections.esemenyek %}{% include "kartya.njk" %}{% endfor %}</div>
+  <p>A pontos időpontokat a <a href="{{ site.facebook }}">Facebook-csoportban</a> hirdetjük meg.</p>
 </section>

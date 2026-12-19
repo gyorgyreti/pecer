@@ -5,7 +5,7 @@ title: Galéria
 <section class="oldal-fej">
   <div class="keret">
     <h1>Galéria</h1>
-    <p class="alcim">Pillanatok a völgyből. A események képei a események oldalán is megtalálhatók.</p>
+    <p class="alcim">Pillanatok a völgyből. Az események képei az események oldalán is megtalálhatók.</p>
   </div>
 </section>
 <section class="keret">
@@ -13,7 +13,7 @@ title: Galéria
   {% for k in galeria.kepek %}
     <figure><a href="{{ k.kep }}"><img src="{{ k.kep }}" alt="{{ k.felirat }}" loading="lazy"></a>{% if k.felirat %}<figcaption>{{ k.felirat }}</figcaption>{% endif %}</figure>
   {% endfor %}
-  {% for r in collections.esemenyek %}{% for k in r.data.kepek %}
+  {% for r in collections.esemenyek | concat(collections.meghivok) %}{% for k in r.data.kepek %}
     <figure><a href="{{ k.kep }}"><img src="{{ k.kep }}" alt="{{ k.felirat or r.data.title }}" loading="lazy"></a><figcaption>{{ k.felirat or r.data.title }} · <a href="{{ r.url }}">{{ r.data.title }}</a></figcaption></figure>
   {% endfor %}{% endfor %}
   </div>

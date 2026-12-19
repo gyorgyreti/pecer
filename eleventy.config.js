@@ -7,9 +7,13 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/css");
   eleventyConfig.addPassthroughCopy("src/img");
 
-  // Események: legújabb elöl
+  // Hagyományos események: évközi sorrend szerint
   eleventyConfig.addCollection("esemenyek", (api) =>
-    api.getFilteredByGlob("src/esemenyek/*.md").sort((a, b) => b.date - a.date)
+    api.getFilteredByGlob("src/esemenyek/*.md").sort((a, b) => (a.data.sorrend || 99) - (b.data.sorrend || 99))
+  );
+  // Konkrét meghívók: legújabb elöl
+  eleventyConfig.addCollection("meghivok", (api) =>
+    api.getFilteredByGlob("src/esemenyek/meghivok/*.md").sort((a, b) => b.date - a.date)
   );
 
   const honapok = ["január", "február", "március", "április", "május", "június",
@@ -26,6 +30,7 @@ export default function (eleventyConfig) {
     const ma = new Date(); ma.setHours(0, 0, 0, 0);
     return items.filter((i) => i.date < ma);
   });
+  eleventyConfig.addFilter("concat", (a, b) => [...(a || []), ...(b || [])]);
   eleventyConfig.addFilter("elso", (arr, n) => (arr || []).slice(0, n));
 
   return {

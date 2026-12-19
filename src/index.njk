@@ -32,12 +32,11 @@ title: Főoldal
   </div>
 </section>
 
-{% set kozelgo = collections.esemenyek | jovobeli | reverse %}
-{% set korabbi = collections.esemenyek | multbeli %}
+{% set kozelgo = collections.meghivok | jovobeli | reverse %}
 <section class="keret">
-  <h2>{% if kozelgo.length %}Közelgő események{% else %}Legutóbbi események{% endif %}</h2>
+  <h2>{% if kozelgo.length %}Közelgő{% else %}Évről évre a Pecérben{% endif %}</h2>
   <div class="kartyak">
-    {% for r in (kozelgo if kozelgo.length else korabbi) | elso(3) %}
+    {% for r in (kozelgo if kozelgo.length else collections.esemenyek) | elso(4) %}
       {% include "kartya.njk" %}
     {% endfor %}
   </div>

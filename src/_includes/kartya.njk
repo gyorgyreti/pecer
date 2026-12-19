@@ -1,7 +1,7 @@
 <a class="kartya" href="{{ r.url }}">
   <img src="{{ r.data.borito or '/img/galeria/kereszt-tavasz-2024.jpg' }}" alt="" loading="lazy">
   <div class="kartya-test">
-    <p class="datum">{{ r.date | datum }}{% if r.data.minta %} <span class="minta-cimke">MINTA</span>{% endif %}</p>
+    {% if r.data.meghivo %}<p class="datum">{{ r.date | datum }}</p>{% elif r.data.idoszak %}<p class="datum">{{ r.data.idoszak }}</p>{% endif %}
     <h3>{{ r.data.title }}</h3>
     {% if r.data.leiras %}<p>{{ r.data.leiras }}</p>{% endif %}
   </div>

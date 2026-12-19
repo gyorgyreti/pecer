@@ -5,9 +5,33 @@ media:
 
 content:
   - name: esemenyek
-    label: Események
+    label: Események (évről évre)
     type: collection
     path: src/esemenyek
+    filename: "{primary}.md"
+    view:
+      fields: [title, idoszak]
+      primary: title
+      sort: [sorrend]
+    fields:
+      - { name: title, label: Név, type: string, required: true }
+      - { name: idoszak, label: Mikor szokott lenni (pl. Advent minden hétvégéjén), type: string }
+      - { name: sorrend, label: Sorrend az oldalon, type: number }
+      - { name: leiras, label: Rövid leírás (a kártyán jelenik meg), type: text }
+      - { name: borito, label: Borítókép, type: image }
+      - name: kepek
+        label: Képek (galéria)
+        type: object
+        list: true
+        fields:
+          - { name: kep, label: Kép, type: image }
+          - { name: felirat, label: Képaláírás, type: string }
+      - { name: body, label: Szöveg, type: rich-text }
+
+  - name: meghivok
+    label: Meghívók (konkrét dátummal)
+    type: collection
+    path: src/esemenyek/meghivok
     filename: "{year}-{month}-{day}-{primary}.md"
     view:
       fields: [title, date]
@@ -27,7 +51,6 @@ content:
         fields:
           - { name: kep, label: Kép, type: image }
           - { name: felirat, label: Képaláírás, type: string }
-      - { name: minta, label: Minta tartalom (kitalált), type: boolean, default: false }
       - { name: body, label: Szöveg, type: rich-text }
 
   - name: tortenet

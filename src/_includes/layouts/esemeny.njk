@@ -4,8 +4,8 @@ layout: layouts/base.njk
 <section class="oldal-fej">
   <div class="keret">
     <p class="felcim"><a href="/esemenyek/">Események</a></p>
-    <h1>{{ title }}{% if minta %} <span class="minta-cimke">MINTA</span>{% endif %}</h1>
-    <p class="alcim">{{ page.date | datum }}{% if ido %}, {{ ido }}{% endif %}{% if helyszin %} · {{ helyszin }}{% endif %}</p>
+    <h1>{{ title }}</h1>
+    {% if meghivo %}<p class="alcim">{{ page.date | datum }}{% if ido %}, {{ ido }}{% endif %}{% if helyszin %} · {{ helyszin }}{% endif %}</p>{% elif idoszak %}<p class="alcim">{{ idoszak }}</p>{% endif %}
   </div>
 </section>
 <article class="keret szoveg">
@@ -19,5 +19,5 @@ layout: layouts/base.njk
     {% endfor %}
   </div>
   {% endif %}
-  <p><a href="/esemenyek/">← Vissza a eseményekhez</a></p>
+  <p><a href="/esemenyek/">← Vissza az eseményekhez</a></p>
 </article>

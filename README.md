@@ -8,7 +8,8 @@ Az oldal [Eleventy](https://www.11ty.dev/) segítségével készül egyszerű Ma
 
 | Mit szeretnél módosítani? | Fájl / mappa |
 | --- | --- |
-| Események (egy esemény = egy fájl) | `src/esemenyek/ÉÉÉÉ-HH-NN-rovid-nev.md` |
+| Évről évre visszatérő események | `src/esemenyek/nev.md` |
+| Konkrét meghívók (dátummal) | `src/esemenyek/meghivok/ÉÉÉÉ-HH-NN-nev.md` |
 | A völgy története | `src/tortenet.md` |
 | Galéria képei | `src/_data/galeria.json` |
 | Név, e-mail, telefon, Facebook | `src/_data/site.json` |
