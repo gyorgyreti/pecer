@@ -96,3 +96,8 @@ article.szoveg { padding: 1rem 0 3rem; }
 .lablec a { color: #fff; }
 .lablec p { margin: .3rem 0; }
 .lablec .kicsi { color: #bfae99; }
+
+/* Szöveges oldalak: táblázat, idézet */
+.szoveg table { border-collapse: collapse; margin: 1rem 0; }
+.szoveg th, .szoveg td { padding: .35em 1em; border-bottom: 1px solid rgb(59 35 20 / .2); text-align: left; }
+.szoveg blockquote { margin: 1rem 0; padding: .5rem 1rem; border-left: 4px solid #c98a00; font-style: italic; }

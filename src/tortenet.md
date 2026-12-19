@@ -18,13 +18,33 @@ Diósgyőr sokáig önálló település volt, csak 1945. január 1-jén lett Mi
 
 ## Honnan kapta a nevét?
 
-A *pecér* régi magyar szó, a kutyákra, főleg a vadászkutyákra felügyelő embert jelentette (innen a mai „sintér” értelmű *kutyapecér* is). A helyi hagyomány szerint a völgy nevét a királyi pecérekről kapta:
+A *pecér* nagyon régi magyar szó. Már 1209-ben felbukkan *pezer* alakban, eredeti jelentése vadászkutyák gondozója, kutyapásztor volt. Később a jelentése megváltozott, és a gyepmestert, sintért is így hívták (innen a ma ismert *kutyapecér*) [6].
+
+A diósgyőri Pecér helynév a nyelvészeti kutatások szerint ebből a foglalkozásnévből származik, és a források évszázadokon át többféle írásmóddal említik [6]:
+
+<div class="nevalakok">
+
+| Év | Névalak |
+|---|---|
+| 1578 | *Pecher* |
+| 1619 | *Pecchér* |
+| 1738 | *Peczér* |
+
+</div>
+
+<span class="ellenorizendo">A névalakok pontos levéltári helyét (melyik oklevélben, összeírásban szerepelnek) még fel kell kutatnunk.</span>
+
+Nem nehéz elképzelni, hogy a névnek köze van a Diósgyőr környéki királyi vadászatokhoz. A diósgyőri vár I. (Nagy) Lajos király idején élte fénykorát, és a király a vár közelében, a Csanyikban és környékén nagy vadaskertet tartott [1] [2]. A vadakat gyűjtő hely emlékét ma is őrzi a Királyasztal helynév [1]. A Miskolczi Pincék Asztaltársasága is úgy tudja, hogy valamikor itt tartották és idomították a nagy vadászatokhoz használt kutyákat [1].
+
+### A pecérek legendája
+
+A diósgyőri hagyomány szerint Mátyás király vadászatai idején a királyi pecérek a mai Pecér környékén éltek a kutyáikkal [2] [6]:
 
 > A király pecérei a mai is Pecér néven nevezett völgyben laktak kutyáival együtt. [2]
 
-Ugyanez a forrás azt is írja, hogy <span class="ellenorizendo">Mátyás király a völgyben lakóházat és földbirtokot adományozott a főpecérnek</span> [2]. A Miskolczi Pincék Asztaltársasága is úgy tudja, hogy valamikor itt tartották és idomították a nagy vadászatokhoz használt kutyákat [1].
+<span class="ellenorizendo">A monda szerint a pecérek nem lakhattak a várban, ezért a vár környékén telepedtek meg, és Mátyás király a főpecérnek éppen ezen a vidéken adott házat és földet</span> [2] [6]. Történelmi bizonyíték arra nincs, hogy valóban Mátyás pecérei laktak itt, de a legenda szépen összecseng a helynév eredetével és Diósgyőr királyi vadászati múltjával.
 
-A háttér hihető: a diósgyőri vár I. (Nagy) Lajos király idején élte fénykorát, és a király a vár közelében, a Csanyikban és környékén nagy vadaskertet tartott [1] [2]. A vadakat gyűjtő hely emlékét ma is őrzi a Királyasztal helynév [1]. <span class="ellenorizendo">Korabeli oklevelet, amely a Pecér nevet és a pecérek itt lakását közvetlenül igazolná, még nem találtunk.</span>
+Ha legközelebb végigsétálsz a Pecérvölgyben, nézz egy pillanatra más szemmel a régi pincékre: lehet, hogy olyan helyen jársz, amelynek a neve több mint hétszáz éve őrzi a királyi vadászatok emlékét.
 
 ## A barátok hegye és a pálosok
 
@@ -66,3 +86,4 @@ Ha tudsz valamit a völgy múltjáról, van régi fotód, térképed, telekköny
 3. Gyulai Éva: *Szőlőbirtoklás Miskolcon a 16. században.* Officina Musei 3. Herman Ottó Múzeum, Miskolc, 1995, [150–153. o., Hungaricana](https://library.hungaricana.hu/hu/view/MEGY_BAZE_Om_03/?pg=150)
 4. Wikipédia: [Diósgyőr](https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91r) (angol nyelvű szócikk)
 5. Mit Miskolc adhatott blog: [Kirándulás a pálosok útján](https://miskolcadhatott.hu/kirandulas-a-baratok-utjan/)
+6. Helytörténeti összefoglaló a Pecérvölgy nevéről, beküldte a weboldal szerkesztője (2026. december). A névalakok és az 1209-es adat nyelvészeti és levéltári forrásai még pontosítandók.
