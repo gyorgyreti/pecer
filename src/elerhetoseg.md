@@ -4,15 +4,14 @@ title: Elérhetőség
 alcim: Merre van a Pecér, és hogyan érhetsz el minket
 ---
 
-<div class="figyelem">
+## Kapcsolat
 
-**MINTA:** az e-mail-cím még helyőrző, a valódira cserélendő.
+A völgy közössége a Facebook-csoportban tartja a kapcsolatot, ott kérdezhetsz, és ott jelennek meg a friss hírek is.
 
-</div>
 
-## Írj nekünk
-
+{%- if site.email %}
 - E-mail: [{{ site.email }}](mailto:{{ site.email }})
+{%- endif %}
 {%- if site.telefon %}
 - Telefon: {{ site.telefon }}
 {%- endif %}
@@ -28,8 +27,6 @@ alcim: Merre van a Pecér, és hogyan érhetsz el minket
 </figure>
 
 A Pecér Miskolc-Diósgyőrben, a Pecérvölgyben található. Találkozási pontnak a völgyben álló **keresztet** ajánljuk, ezt mindenki ismeri (Pecérvölgy 2 környéke, a Pecér dűlő és a Pecérvölgy utca találkozásánál).
-
-<span class="ellenorizendo">A megközelítés részletei (busz, parkolás) még kiegészítendők.</span>
 
 <div class="terkep">
   <iframe title="Térkép: a kereszt a Pecérvölgyben" src="https://www.openstreetmap.org/export/embed.html?bbox={{ site.kereszt_lon - 0.006 }}%2C{{ site.kereszt_lat - 0.003 }}%2C{{ site.kereszt_lon + 0.006 }}%2C{{ site.kereszt_lat + 0.003 }}&amp;layer=mapnik&amp;marker={{ site.kereszt_lat }}%2C{{ site.kereszt_lon }}" loading="lazy"></iframe>

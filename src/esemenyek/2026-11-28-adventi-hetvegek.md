@@ -4,7 +4,7 @@ date: 2026-11-28
 ido: advent minden hétvégéjén
 helyszin: Pecérvölgy, a pincesor
 leiras: Ünnepi díszítés, gyertyagyújtás, karácsonyi zene, forralt bor és házi sütemények advent minden hétvégéjén.
-borito: /img/esemenyek/karacsony.svg
+borito: /img/galeria/kereszt-telen.jpg
 ---
 
 Adventre ünnepi díszbe öltöztettük a pincesort. Az első közös összejövetel november utolsó hétvégéjén, szombaton volt, és advent minden hétvégéjén folytatjuk:
@@ -16,4 +16,4 @@ Adventre ünnepi díszbe öltöztettük a pincesort. Az első közös összejöv
 
 A díszítésről és a völgy közösségéről a boon.hu is írt: [Közös munka során barátságok születnek Pecérvölgyben](https://www.boon.hu/helyi-kozelet/2026/11/pincesor-pecervolgy-adventi-diszek).
 
-<span class="ellenorizendo">A pontos kezdési időpontokat még pontosítjuk.</span>
+A friss időpontokat a [Facebook-csoportban]({{ site.facebook }}) találod.

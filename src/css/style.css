@@ -44,7 +44,7 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin-top: 1.6em; }
 }
 
 /* Hős */
-.hos { background: linear-gradient(rgb(40 20 10 / .55), rgb(40 20 10 / .55)), url("../img/galeria/pincesor.svg") center / cover; color: #fff; padding: clamp(4rem, 12vw, 8rem) 0; }
+.hos { background: linear-gradient(rgb(40 20 10 / .62), rgb(40 20 10 / .62)), url("../img/galeria/kereszt-mindenszentek-2023.jpg") center 40% / cover; color: #fff; padding: clamp(4rem, 12vw, 8rem) 0; }
 .hos h1 { color: #fff; max-width: 16em; }
 .hos .bevezeto { font-size: 1.25rem; max-width: 36em; }
 .felcim { text-transform: uppercase; letter-spacing: .12em; font-size: .85rem; font-weight: 600; margin: 0; opacity: .9; }
