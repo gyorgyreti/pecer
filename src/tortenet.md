@@ -38,11 +38,15 @@ Nem nehéz elképzelni, hogy a névnek köze van a Diósgyőr környéki király
 
 ### A pecérek legendája
 
-A diósgyőri hagyomány szerint Mátyás király vadászatai idején a királyi pecérek a mai Pecér környékén éltek a kutyáikkal [2] [6]:
+A diósgyőri hagyomány szerint Mátyás király vadászatai idején a királyi pecérek a mai Pecér környékén éltek a kutyáikkal [2] [6]. A legenda leírt változata Fölföldy Sándor 1934-es *Diósgyőri mondák-regék* című gyűjteményében olvasható [8]:
 
-> A király pecérei a mai is Pecér néven nevezett völgyben laktak kutyáival együtt. [2]
+> A király pecérei a mai is Pecér néven nevezett völgyben laktak kutyáival együtt. [8]
 
-<span class="ellenorizendo">A monda szerint a pecérek nem lakhattak a várban, ezért a vár környékén telepedtek meg, és Mátyás király a főpecérnek éppen ezen a vidéken adott házat és földet</span> [2] [6]. Történelmi bizonyíték arra nincs, hogy valóban Mátyás pecérei laktak itt, de a legenda szépen összecseng a helynév eredetével és Diósgyőr királyi vadászati múltjával.
+A monda szerint Mátyás király szívesen vadászott Diósgyőr erdeiben, és vadkanvadászatain a pecérek bámulatosan idomított kutyákkal hajtották a vadat. Hogy a kutyák munkáját lássák, sok külföldi vendég is eljött. A pecérek nélkülözhetetlenek voltak, mégsem lakhattak a várban: a várárkon túl, a völgyben kellett letelepedniük.
+
+Egy nagy vadászat után a király a vendégeivel a **Királyasztala** nevű forrásnál ebédelt. A főpecér a király kedvenc kutyájával nem messze járt, amikor az eb eltépte a szíját, a megterített asztalhoz rohant, és elkapta a király helyére tett pecsenyét. Mire a főpecér utolérte, a kutya már megette, és néhány lépés múlva kimúlt: a pecsenye mérgezett volt. A főpecér titokban elmondta a királynak, mi történt. Mátyás megtiltotta, hogy bárkinek szóljon róla, így sosem derült ki, melyik külföldi vendég akarta megmérgezni. Hálából a király **a mai Pecér-völgyben adományozott a főpecérnek lakóházat és földbirtokot** [8].
+
+<span class="ellenorizendo">Ez monda, nem történeti forrás: arra nincs bizonyíték, hogy valóban Mátyás pecérei laktak itt, vagy hogy az adomány megtörtént.</span> A legenda viszont szépen összecseng a helynév eredetével és Diósgyőr királyi vadászati múltjával, és valószínűleg innen ered a többi helyi írásban is visszatérő Mátyás-kori adomány története.
 
 Ha legközelebb végigsétálsz a Pecérvölgyben, nézz egy pillanatra más szemmel a régi pincékre: lehet, hogy olyan helyen jársz, amelynek a neve több mint hétszáz éve őrzi a királyi vadászatok emlékét.
 
@@ -96,3 +100,4 @@ Ha tudsz valamit a völgy múltjáról, van régi fotód, térképed, telekköny
 5. Mit Miskolc adhatott blog: [Kirándulás a pálosok útján](https://miskolcadhatott.hu/kirandulas-a-baratok-utjan/)
 6. Helytörténeti összefoglaló a Pecérvölgy nevéről, beküldte a weboldal szerkesztője (2026. december). A névalakok és az 1209-es adat nyelvészeti és levéltári forrásai még pontosítandók.
 7. (balázs): Diósgyőri meditációk. Osztályozták a hegyeket. *Déli Hírlap*, 23. évf. 207. sz., 1991. szeptember.
+8. Fölföldy Sándor: *Diósgyőri mondák-regék.* Diósgyőr, 1934. (A Pecér és a Királyasztala mondája.)
