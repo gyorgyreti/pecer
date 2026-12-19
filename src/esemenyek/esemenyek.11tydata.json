@@ -1,0 +1,4 @@
+{
+  "layout": "layouts/esemeny.njk",
+  "permalink": "/esemenyek/{{ page.fileSlug }}/"
+}

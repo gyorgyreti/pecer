@@ -8,7 +8,7 @@ title: Főoldal
     <h1>{{ site.szlogen }}</h1>
     <p class="bevezeto">Egy völgy a város szélén, ahol a présházak ajtaja nyitva áll, a szomszéd átszól a kerítésen, és egy pohár bor mellett mindig van idő egy jó beszélgetésre.</p>
     <p class="gombok">
-      <a class="gomb" href="/rendezvenyek/">Közelgő rendezvények</a>
+      <a class="gomb" href="/esemenyek/">Közelgő események</a>
       <a class="gomb gomb-masodlagos" href="/tortenet/">A völgy története</a>
     </p>
   </div>
@@ -18,12 +18,12 @@ title: Főoldal
   <div>
     <h2>Pincék</h2>
     <p>A domboldalba vájt pincék és présházak generációk óta őrzik a bort, a szerszámokat és a történeteket.</p>
-    <p><a href="/pincek/">Ismerd meg a pincéket →</a></p>
+    <p><a href="/galeria/">Képek a völgyből →</a></p>
   </div>
   <div>
     <h2>Közösség</h2>
     <p>Telektulajdonosok, baráti társaságok, borosgazdák: a Pecér az itt élőktől és ide járóktól lesz Pecér.</p>
-    <p><a href="/pincek/">Társaságok →</a></p>
+    <p><a href="{{ site.facebook }}">Csatlakozz a Facebook-csoporthoz →</a></p>
   </div>
   <div>
     <h2>Történet</h2>
@@ -32,16 +32,16 @@ title: Főoldal
   </div>
 </section>
 
-{% set kozelgo = collections.rendezvenyek | jovobeli | reverse %}
-{% set korabbi = collections.rendezvenyek | multbeli %}
+{% set kozelgo = collections.esemenyek | jovobeli | reverse %}
+{% set korabbi = collections.esemenyek | multbeli %}
 <section class="keret">
-  <h2>{% if kozelgo.length %}Közelgő rendezvények{% else %}Legutóbbi rendezvények{% endif %}</h2>
+  <h2>{% if kozelgo.length %}Közelgő események{% else %}Legutóbbi események{% endif %}</h2>
   <div class="kartyak">
     {% for r in (kozelgo if kozelgo.length else korabbi) | elso(3) %}
       {% include "kartya.njk" %}
     {% endfor %}
   </div>
-  <p><a href="/rendezvenyek/">Összes rendezvény →</a></p>
+  <p><a href="/esemenyek/">Összes esemény →</a></p>
 </section>
 
 <section class="sav">

@@ -1,12 +1,12 @@
 ---
 layout: layouts/base.njk
-title: Rendezvények
+title: Események
 ---
-{% set kozelgo = collections.rendezvenyek | jovobeli | reverse %}
-{% set korabbi = collections.rendezvenyek | multbeli %}
+{% set kozelgo = collections.esemenyek | jovobeli | reverse %}
+{% set korabbi = collections.esemenyek | multbeli %}
 <section class="oldal-fej">
   <div class="keret">
-    <h1>Rendezvények</h1>
+    <h1>Események</h1>
     <p class="alcim">Szüret, pincenyitogató, karácsony és minden, ami összehozza a völgyet</p>
   </div>
 </section>
@@ -14,9 +14,9 @@ title: Rendezvények
   <h2>Közelgő</h2>
   {% if kozelgo.length %}
   <div class="kartyak">{% for r in kozelgo %}{% include "kartya.njk" %}{% endfor %}</div>
-  {% else %}<p>Jelenleg nincs meghirdetett rendezvény.</p>{% endif %}
+  {% else %}<p>Jelenleg nincs meghirdetett esemény.</p>{% endif %}
   {% if korabbi.length %}
-  <h2>Korábbi rendezvények</h2>
+  <h2>Korábbi események</h2>
   <div class="kartyak">{% for r in korabbi %}{% include "kartya.njk" %}{% endfor %}</div>
   {% endif %}
 </section>

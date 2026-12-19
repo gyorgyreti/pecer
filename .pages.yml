@@ -4,10 +4,10 @@ media:
   output: /img
 
 content:
-  - name: rendezvenyek
-    label: Rendezvények
+  - name: esemenyek
+    label: Események
     type: collection
-    path: src/rendezvenyek
+    path: src/esemenyek
     filename: "{year}-{month}-{day}-{primary}.md"
     view:
       fields: [title, date]
@@ -29,26 +29,6 @@ content:
           - { name: felirat, label: Képaláírás, type: string }
       - { name: minta, label: Minta tartalom (kitalált), type: boolean, default: false }
       - { name: body, label: Szöveg, type: rich-text }
-
-  - name: pincek
-    label: Pincék és társaságok
-    type: collection
-    path: src/pincek
-    filename: "{primary}.md"
-    view:
-      fields: [title, tipus]
-    fields:
-      - { name: title, label: Név, type: string, required: true }
-      - name: tipus
-        label: Típus
-        type: select
-        options:
-          values: [Borospince, Baráti társaság, Borosgazda, Telek, Egyéb]
-      - { name: leiras, label: Rövid leírás, type: text }
-      - { name: kep, label: Kép, type: image }
-      - { name: kapcsolat, label: Kapcsolat, type: string }
-      - { name: minta, label: Minta tartalom (kitalált), type: boolean, default: false }
-      - { name: body, label: Bemutatkozás, type: rich-text }
 
   - name: tortenet
     label: Történet oldal

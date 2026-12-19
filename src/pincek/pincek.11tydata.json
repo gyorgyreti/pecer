@@ -1,4 +1,0 @@
-{
-  "layout": "layouts/pince.njk",
-  "permalink": "/pincek/{{ page.fileSlug }}/"
-}

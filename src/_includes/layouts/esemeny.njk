@@ -3,7 +3,7 @@ layout: layouts/base.njk
 ---
 <section class="oldal-fej">
   <div class="keret">
-    <p class="felcim"><a href="/rendezvenyek/">Rendezvények</a></p>
+    <p class="felcim"><a href="/esemenyek/">Események</a></p>
     <h1>{{ title }}{% if minta %} <span class="minta-cimke">MINTA</span>{% endif %}</h1>
     <p class="alcim">{{ page.date | datum }}{% if ido %}, {{ ido }}{% endif %}{% if helyszin %} · {{ helyszin }}{% endif %}</p>
   </div>
@@ -19,5 +19,5 @@ layout: layouts/base.njk
     {% endfor %}
   </div>
   {% endif %}
-  <p><a href="/rendezvenyek/">← Vissza a rendezvényekhez</a></p>
+  <p><a href="/esemenyek/">← Vissza a eseményekhez</a></p>
 </article>

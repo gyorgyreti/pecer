@@ -1,10 +1,12 @@
 {
   "nev": "Pecér",
   "szlogen": "Pincék, barátok és több száz év egy miskolci völgyben",
-  "leiras": "A miskolci Pecér-völgy weboldala: borospincék, telkek, baráti társaságok, rendezvények és a völgy története.",
+  "leiras": "A miskolci Pecér-völgy weboldala: borospincék, telkek, baráti társaságok, események és a völgy története.",
   "email": "pecer@example.com",
   "telefon": "",
-  "facebook": "",
-  "cim": "Miskolc, Pecér-völgy",
-  "terkep_kereses": "Pecér, Miskolc"
+  "facebook": "https://www.facebook.com/groups/180778396518803",
+  "cim": "Miskolc, Pecérvölgy",
+  "terkep_kereses": "Pecérvölgy 2, Miskolc",
+  "kereszt_lat": 48.110637,
+  "kereszt_lon": 20.686499
 }

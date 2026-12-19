@@ -7,15 +7,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/css");
   eleventyConfig.addPassthroughCopy("src/img");
 
-  // Rendezvények: legújabb elöl
-  eleventyConfig.addCollection("rendezvenyek", (api) =>
-    api.getFilteredByGlob("src/rendezvenyek/*.md").sort((a, b) => b.date - a.date)
-  );
-  // Pincék / társaságok: név szerint
-  eleventyConfig.addCollection("pincek", (api) =>
-    api.getFilteredByGlob("src/pincek/*.md").sort((a, b) =>
-      (a.data.title || "").localeCompare(b.data.title || "", "hu")
-    )
+  // Események: legújabb elöl
+  eleventyConfig.addCollection("esemenyek", (api) =>
+    api.getFilteredByGlob("src/esemenyek/*.md").sort((a, b) => b.date - a.date)
   );
 
   const honapok = ["január", "február", "március", "április", "május", "június",

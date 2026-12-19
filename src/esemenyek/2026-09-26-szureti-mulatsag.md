@@ -4,7 +4,7 @@ date: 2026-09-26
 ido: 10:00-tól
 helyszin: Pecér
 leiras: Közös szüret, préselés és vacsora a völgyben.
-borito: /img/rendezvenyek/szuret.svg
+borito: /img/esemenyek/szuret.svg
 minta: true
 kepek:
   - kep: /img/galeria/szuret.svg
@@ -15,7 +15,7 @@ kepek:
 
 <div class="figyelem">
 
-**MINTA:** kitalált rendezvény, azt mutatja, hogyan jelenik meg egy elmúlt esemény képekkel.
+**MINTA:** kitalált esemény, azt mutatja, hogyan jelenik meg egy elmúlt esemény képekkel.
 
 </div>
 

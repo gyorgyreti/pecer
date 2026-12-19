@@ -6,7 +6,7 @@ alcim: Merre van a Pecér, és hogyan érhetsz el minket
 
 <div class="figyelem">
 
-**MINTA:** az e-mail-cím és a kapcsolattartási adatok helyőrzők, a valódiakra cserélendők.
+**MINTA:** az e-mail-cím még helyőrző, a valódira cserélendő.
 
 </div>
 
@@ -17,14 +17,16 @@ alcim: Merre van a Pecér, és hogyan érhetsz el minket
 - Telefon: {{ site.telefon }}
 {%- endif %}
 {%- if site.facebook %}
-- Facebook: [{{ site.facebook }}]({{ site.facebook }})
+- Facebook-csoport: [Pecér a Facebookon]({{ site.facebook }})
 {%- endif %}
 
 ## Megközelítés
 
-A Pecér Miskolcon, egy völgyben található. <span class="ellenorizendo">A pontos megközelítési leírás (autóval, busszal, gyalog) és a parkolási lehetőségek még kiegészítendők.</span>
+A Pecér Miskolc-Diósgyőrben, a Pecérvölgyben található. Találkozási pontnak a völgyben álló **keresztet** ajánljuk, ezt mindenki ismeri (Pecérvölgy 2 környéke, a Pecér dűlő és a Pecérvölgy utca találkozásánál).
+
+<span class="ellenorizendo">A megközelítés részletei (busz, parkolás) még kiegészítendők.</span>
 
 <div class="terkep">
-  <iframe title="Térkép: {{ site.terkep_kereses }}" src="https://www.openstreetmap.org/export/embed.html?bbox=20.70%2C48.06%2C20.84%2C48.13&amp;layer=mapnik" loading="lazy"></iframe>
-  <p class="kicsi"><a href="https://www.openstreetmap.org/search?query={{ site.terkep_kereses | urlencode }}">Keresés az OpenStreetMap-en</a> · <a href="https://www.google.com/maps/search/{{ site.terkep_kereses | urlencode }}">Google Térkép</a></p>
+  <iframe title="Térkép: a kereszt a Pecérvölgyben" src="https://www.openstreetmap.org/export/embed.html?bbox={{ site.kereszt_lon - 0.006 }}%2C{{ site.kereszt_lat - 0.003 }}%2C{{ site.kereszt_lon + 0.006 }}%2C{{ site.kereszt_lat + 0.003 }}&amp;layer=mapnik&amp;marker={{ site.kereszt_lat }}%2C{{ site.kereszt_lon }}" loading="lazy"></iframe>
+  <p class="kicsi">A jelölő a keresztet mutatja. <a href="https://www.google.com/maps/dir/?api=1&amp;destination={{ site.kereszt_lat }},{{ site.kereszt_lon }}">Útvonaltervezés (Google Térkép)</a> · <a href="https://www.openstreetmap.org/?mlat={{ site.kereszt_lat }}&amp;mlon={{ site.kereszt_lon }}#map=17/{{ site.kereszt_lat }}/{{ site.kereszt_lon }}">OpenStreetMap</a></p>
 </div>

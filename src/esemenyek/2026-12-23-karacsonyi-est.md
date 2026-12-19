@@ -4,13 +4,13 @@ date: 2026-12-23
 ido: 17:00-tól
 helyszin: Pecér, a pincesor közepén
 leiras: Mécsesek a pincék előtt, forralt bor, pogácsa és közös éneklés az év utolsó pecéri estéjén.
-borito: /img/rendezvenyek/karacsony.svg
+borito: /img/esemenyek/karacsony.svg
 minta: true
 ---
 
 <div class="figyelem">
 
-**MINTA:** ez egy kitalált rendezvény, azt mutatja, hogyan néz ki egy meghívó az oldalon.
+**MINTA:** ez egy kitalált esemény, azt mutatja, hogyan néz ki egy meghívó az oldalon.
 
 </div>
 

@@ -1,8 +1,22 @@
 [
-  { "cim": "Főoldal", "url": "/" },
-  { "cim": "Történet", "url": "/tortenet/" },
-  { "cim": "Pincék és társaságok", "url": "/pincek/" },
-  { "cim": "Rendezvények", "url": "/rendezvenyek/" },
-  { "cim": "Galéria", "url": "/galeria/" },
-  { "cim": "Elérhetőség", "url": "/elerhetoseg/" }
+  {
+    "cim": "Főoldal",
+    "url": "/"
+  },
+  {
+    "cim": "Történet",
+    "url": "/tortenet/"
+  },
+  {
+    "cim": "Események",
+    "url": "/esemenyek/"
+  },
+  {
+    "cim": "Galéria",
+    "url": "/galeria/"
+  },
+  {
+    "cim": "Elérhetőség",
+    "url": "/elerhetoseg/"
+  }
 ]
