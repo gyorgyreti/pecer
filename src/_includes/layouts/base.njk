@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title and page.url != "/" %}{{ title }} · {% endif %}{{ site.nev }}</title>
+  <meta name="description" content="{{ leiras or site.leiras }}">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="ugras" href="#tartalom">Ugrás a tartalomra</a>
+  <header class="fejlec">
+    <div class="keret fejlec-belso">
+      <a class="logo" href="/"><img src="/img/favicon.svg" alt="" width="32" height="32"> {{ site.nev }}</a>
+      <input type="checkbox" id="menu-kapcsolo" class="menu-kapcsolo" aria-label="Menü">
+      <label for="menu-kapcsolo" class="menu-gomb" aria-hidden="true"><span></span><span></span><span></span></label>
+      <nav aria-label="Fő menü">
+        <ul>
+        {%- for m in menu %}
+          <li><a href="{{ m.url }}"{% if page.url == m.url or (m.url != "/" and page.url.startsWith(m.url)) %} aria-current="page"{% endif %}>{{ m.cim }}</a></li>
+        {%- endfor %}
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="tartalom">
+    {{ content | safe }}
+  </main>
+  <footer class="lablec">
+    <div class="keret">
+      <p><strong>{{ site.nev }}</strong> · {{ site.cim }}</p>
+      <p><a href="/elerhetoseg/">Elérhetőség</a>{% if site.facebook %} · <a href="{{ site.facebook }}">Facebook</a>{% endif %}</p>
+      <p class="kicsi">Az oldal első változata: a <span class="minta-cimke">MINTA</span> jelölésű részek kitalált, helyőrző tartalmak.</p>
+    </div>
+  </footer>
+</body>
+</html>

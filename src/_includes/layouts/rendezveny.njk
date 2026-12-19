@@ -1,0 +1,23 @@
+---
+layout: layouts/base.njk
+---
+<section class="oldal-fej">
+  <div class="keret">
+    <p class="felcim"><a href="/rendezvenyek/">Rendezvények</a></p>
+    <h1>{{ title }}{% if minta %} <span class="minta-cimke">MINTA</span>{% endif %}</h1>
+    <p class="alcim">{{ page.date | datum }}{% if ido %}, {{ ido }}{% endif %}{% if helyszin %} · {{ helyszin }}{% endif %}</p>
+  </div>
+</section>
+<article class="keret szoveg">
+  {% if borito %}<img class="borito" src="{{ borito }}" alt="{{ title }}">{% endif %}
+  {{ content | safe }}
+  {% if kepek and kepek.length %}
+  <h2>Képek</h2>
+  <div class="galeria">
+    {% for k in kepek %}
+    <figure><a href="{{ k.kep }}"><img src="{{ k.kep }}" alt="{{ k.felirat or title }}" loading="lazy"></a>{% if k.felirat %}<figcaption>{{ k.felirat }}</figcaption>{% endif %}</figure>
+    {% endfor %}
+  </div>
+  {% endif %}
+  <p><a href="/rendezvenyek/">← Vissza a rendezvényekhez</a></p>
+</article>

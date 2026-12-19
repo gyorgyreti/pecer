@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Pincesor alkonyatkor">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4a259"/><stop offset="1" stop-color="#f7d9a8"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <circle cx="620" cy="170" r="60" fill="#fbe3a1"/>
+  <path d="M0 260 Q200 170 400 230 T800 200 V500 H0Z" fill="#8a9a5b"/>
+  <path d="M0 320 Q250 250 520 300 T800 290 V500 H0Z" fill="#6b7d3f"/>
+  <g transform="translate(170 372) scale(0.9)">
+    <path d="M-60 0 L-60 -50 Q0 -100 60 -50 L60 0 Z" fill="#e9dcc4"/>
+    <path d="M-28 0 L-28 -38 Q0 -66 28 -38 L28 0 Z" fill="#3b2314"/>
+    <path d="M-28 -20 H28 M0 -60 V0" stroke="#5a3a22" stroke-width="3"/>
+    
+  </g><g transform="translate(400 362) scale(1)">
+    <path d="M-60 0 L-60 -50 Q0 -100 60 -50 L60 0 Z" fill="#efe3cc"/>
+    <path d="M-28 0 L-28 -38 Q0 -66 28 -38 L28 0 Z" fill="#3b2314"/>
+    <path d="M-28 -20 H28 M0 -60 V0" stroke="#5a3a22" stroke-width="3"/>
+    
+  </g><g transform="translate(630 376) scale(0.85)">
+    <path d="M-60 0 L-60 -50 Q0 -100 60 -50 L60 0 Z" fill="#e4d4b8"/>
+    <path d="M-28 0 L-28 -38 Q0 -66 28 -38 L28 0 Z" fill="#3b2314"/>
+    <path d="M-28 -20 H28 M0 -60 V0" stroke="#5a3a22" stroke-width="3"/>
+    
+  </g>
+  <path d="M0 380 Q300 340 800 380 V500 H0Z" fill="#4f5e2c"/>
+  
+</svg>
