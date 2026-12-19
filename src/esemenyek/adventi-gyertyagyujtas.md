@@ -1,7 +1,7 @@
 ---
 title: Adventi gyertyagyújtások
 idoszak: Advent minden szombatján, 17 órától
-sorrend: 4
+sorrend: 3
 leiras: Szombat esténként gyertyagyújtás, forralt bor, házi sütemény és baráti beszélgetés.
 borito: /img/galeria/kereszt-telen.jpg
 ---
