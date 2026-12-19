@@ -20,19 +20,25 @@ Diósgyőr sokáig önálló település volt, csak 1945. január 1-jén lett Mi
 
 A *pecér* nagyon régi magyar szó. Már 1209-ben felbukkan *pezer* alakban, eredeti jelentése vadászkutyák gondozója, kutyapásztor volt. Később a jelentése megváltozott, és a gyepmestert, sintért is így hívták (innen a ma ismert *kutyapecér*) [6].
 
-A diósgyőri Pecér helynév a nyelvészeti kutatások szerint ebből a foglalkozásnévből származik, és a források évszázadokon át többféle írásmóddal említik [6]:
+A diósgyőri Pecér helynév a nyelvészeti kutatás szerint ebből a *pecér* ’kutyagondozó’ jelentésű szóból ered, és **1343-tól adatolható** [9]. A források évszázadokon át többféle írásmóddal említik [9]:
 
 <div class="nevalakok">
 
 | Év | Névalak |
 |---|---|
+| 1343 | első ismert említés |
 | 1578 | *Pecher* |
-| 1619 | *Pecchér* |
+| 1619 | *Pechér* |
 | 1738 | *Peczér* |
 
 </div>
 
-<span class="ellenorizendo">A névalakok pontos levéltári helyét (melyik oklevélben, összeírásban szerepelnek) még fel kell kutatnunk.</span>
+A tanulmány szerint a név talán a királyi udvar diósgyőri várbeli tartózkodásához köthető [9]. A 19. századi kataszteri térképen *Peczér* néven szerepel, a Baráthegy és a Fazekas között, a völgy aljában sűrűn sorakozó épületekkel:
+
+<figure class="terkep">
+  <a href="/img/tortenet/peczer-kataszteri-terkep.jpg"><img src="/img/tortenet/peczer-kataszteri-terkep.jpg" alt="Régi kataszteri térkép részlete: középen a Peczér felirat, körülötte Baráthegy, Bokancs, Taknyos, Farkasség, Fazekas és Kankós dűlők, a völgyben sűrűn sorakozó épületekkel" loading="lazy"></a>
+  <figcaption>A Peczér a Habsburg Birodalom 19. századi kataszteri térképén. Körülötte a Baráthegy, a Bokancs, a Taknyos, a Farkasség, a Fazekas és a Kankós dűlő.</figcaption>
+</figure>
 
 Nem nehéz elképzelni, hogy a névnek köze van a Diósgyőr környéki királyi vadászatokhoz. A diósgyőri vár I. (Nagy) Lajos király idején élte fénykorát, és a király a vár közelében, a Csanyikban és környékén nagy vadaskertet tartott [1] [2]. A vadakat gyűjtő hely emlékét ma is őrzi a Királyasztal helynév [1]. A Miskolczi Pincék Asztaltársasága is úgy tudja, hogy valamikor itt tartották és idomították a nagy vadászatokhoz használt kutyákat [1].
 
@@ -101,3 +107,4 @@ Ha tudsz valamit a völgy múltjáról, van régi fotód, térképed, telekköny
 6. Helytörténeti összefoglaló a Pecérvölgy nevéről, beküldte a weboldal szerkesztője (2026. december). A névalakok és az 1209-es adat nyelvészeti és levéltári forrásai még pontosítandók.
 7. (balázs): Diósgyőri meditációk. Osztályozták a hegyeket. *Déli Hírlap*, 23. évf. 207. sz., 1991. szeptember.
 8. Fölföldy Sándor: *Diósgyőri mondák-regék.* Diósgyőr, 1934. (A Pecér és a Királyasztala mondája.)
+9. Diósgyőr középmagyar kori helyneveinek nyelvi elemzése. *Magyar Nyelvjárások* XXXIX. (A Debreceni Egyetem Magyar Nyelvtudományi Tanszékének évkönyve), Debrecen, 2001, 147–158. o. A *Pecér* szócikk hivatkozásai: MNyj. 38: 453; FNESz. II, 328.
