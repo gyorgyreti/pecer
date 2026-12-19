@@ -54,11 +54,19 @@ A pálosok a hegyoldalban a szőlő és a bor tárolására alkalmas pincéket a
 
 ## Szőlő és bor Miskolc és Diósgyőr dombjain
 
-Miskolc évszázadokon át jelentős bortermelő város volt. A 16. századi tizedjegyzékek szerint a városban 14 bortermő hegy (promontorium) volt, és ezek neve ma is él a földrajzi nevekben [3]. A diósgyőri várnak ugyanakkor kevés saját kezelésű szőlője volt [3]. <span class="ellenorizendo">Hogy a Pecér-völgy mikor lett szőlőhegy és pincesor, és szerepel-e a régi tizedjegyzékekben, még kutatandó.</span>
+Miskolc évszázadokon át jelentős bortermelő város volt. A 16. századi tizedjegyzékek szerint a városban 14 bortermő hegy (promontorium) volt, és ezek neve ma is él a földrajzi nevekben [3]. A diósgyőri várnak ugyanakkor kevés saját kezelésű szőlője volt [3].
+
+Diósgyőrben is a 16. századtól vannak adataink. 1578-ban Diósgyőr határában 14 helyen termett szőlő, és a bor tizedét az uradalomnak kellett fizetni: bortizedet 157 diósgyőri és 30 miskolci, összesen 187 gazda fizetett [7]. Az egyháznak minden termelő egy köböl bort tartozott adni, és Diósgyőrben a „hegyi köböl” volt a mérce, amely a szokásos 13,4 literes köböl duplája, 26,8 liter volt [7]. 1659-ben a gazdákon kívül a vár katonáinak és szolgáinak is volt szőlője a környéken: a várbeli porkolábnak, a darabontoknak, a pattantyúsoknak, a kapu- és tömlöctartó szolgáknak [7].
+
+### Amikor osztályozták a hegyeket
+
+1840. október 2-án az uradalom és a mezőváros vezetősége a szőlőtermés minősége szerint osztályozta Diósgyőr szőlőhegyeit [7]. Az első osztályba az Alsó Előhegy, a Felső Előhegy, az Előhegy teteje és a Felső Baráthegy került. A második osztályba került többek között a **Pecéroldal**, a Kis és Nagy Erenyő, a Nagy Bakos, az Ostor, a Szilvás-völgy, a Petákos, a Fazekas, a Kankós, a Galya és a Nyírjes [7]. A jegyzőkönyvet a mezőváros pecsétjével erősítették meg, és ugyanott két gazdát a szőlők gázoltatásáért és a káromkodásért 12 pálcaütésre ítéltek, amit nyilvánosan végre is hajtottak [7].
+
+A hegyek rendjére a **hegybíró** ügyelt: ő rendezte a gazdák vitás ügyeit és a közös teendőket. A **csőszök**, kerülők fokossal és tarisznyával járták a hegyoldalakat, zimankós időben kunyhóból lesték a rájuk bízott területet, és elfogták vagy jelentették a tolvajokat [7].
 
 ## A pincék és présházak
 
-A völgy oldalába vájt pincék a bor tárolására, a présházak a szüret utáni munkára szolgáltak. Hogy évszázadok óta álltak itt borpincék, azt helyi írások is említik [5]. <span class="ellenorizendo">Hogy a mai pincék közül melyik a legrégebbi, és mikor épültek, azt még nem tudjuk.</span>
+A borok tárolására pincéket ástak a hegyoldalba, eléjük pedig présházat építettek a szüret eszközeinek. Diósgyőrben **a legtöbb pince a Pecér-völgyben volt, és ma is itt van** [7]. <span class="ellenorizendo">Egy 1824-es térkép szerint 46 pince vagy présház állt itt (a forrás szövege ezen a ponton olvashatatlan, ezért a pontos jelentése bizonytalan)</span> [7]. Hogy évszázadok óta álltak itt borpincék, azt helyi írások is említik [5]. <span class="ellenorizendo">Hogy a mai pincék közül melyik a legrégebbi, és mikor épültek, azt még nem tudjuk.</span>
 
 ## A filoxéra és a 20. század
 
@@ -87,3 +95,4 @@ Ha tudsz valamit a völgy múltjáról, van régi fotód, térképed, telekköny
 4. Wikipédia: [Diósgyőr](https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91r) (angol nyelvű szócikk)
 5. Mit Miskolc adhatott blog: [Kirándulás a pálosok útján](https://miskolcadhatott.hu/kirandulas-a-baratok-utjan/)
 6. Helytörténeti összefoglaló a Pecérvölgy nevéről, beküldte a weboldal szerkesztője (2026. december). A névalakok és az 1209-es adat nyelvészeti és levéltári forrásai még pontosítandók.
+7. (balázs): Diósgyőri meditációk. Osztályozták a hegyeket. *Déli Hírlap*, 23. évf. 207. sz., 1991. szeptember.
