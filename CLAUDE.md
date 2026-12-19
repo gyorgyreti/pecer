@@ -10,6 +10,10 @@ Magyar nyelvű statikus oldal (Eleventy 3, Nunjucks + Markdown). A `main` ágra 
 4. Az útvonalak `/img/...` alakúak; az alútvonalat (pl. `/pecer/`) az Eleventy HtmlBasePlugin automatikusan hozzáteszi, ne írd bele kézzel.
 5. A közelgő/korábbi besorolás építéskor dől el (a workflow hetente újraépít).
 
+## Sajtómegjelenés
+
+`src/_data/megjelenesek.json` `cikkek` listájába (cim, forras, datum, leiras, url), a követőparamétereket (pl. `fbclid`) hagyd le a linkről. A főoldal „Rólunk írták” része mutatja.
+
 ## Szabályok
 
 - Ne találj ki tényeket a Pecér történetéről. Ami nincs forrással alátámasztva, azt `<span class="ellenorizendo">…</span>` jelöléssel írd, a kitalált példatartalmat `minta: true`-val.

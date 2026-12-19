@@ -68,3 +68,20 @@ content:
       - { name: facebook, label: Facebook oldal címe, type: string }
       - { name: cim, label: Cím / helyszín, type: string }
       - { name: terkep_kereses, label: Térképes keresőszó, type: string }
+
+  - name: megjelenesek
+    label: Rólunk írták (sajtó)
+    type: file
+    path: src/_data/megjelenesek.json
+    format: json
+    fields:
+      - name: cikkek
+        label: Cikkek
+        type: object
+        list: true
+        fields:
+          - { name: cim, label: Cím, type: string }
+          - { name: forras, label: Forrás (újság, oldal), type: string }
+          - { name: datum, label: Megjelenés dátuma, type: date }
+          - { name: leiras, label: Rövid leírás, type: text }
+          - { name: url, label: Link, type: string }
