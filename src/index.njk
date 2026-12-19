@@ -44,6 +44,17 @@ title: Főoldal
   <p><a href="/esemenyek/">Összes esemény →</a></p>
 </section>
 
+{% if megjelenesek.cikkek.length %}
+<section class="keret">
+  <h2>Rólunk írták</h2>
+  <ul class="cikkek">
+  {% for c in megjelenesek.cikkek %}
+    <li><a href="{{ c.url }}">{{ c.cim }}</a><br><span class="kicsi">{{ c.forras }} · {{ c.datum | datum }}{% if c.leiras %} · {{ c.leiras }}{% endif %}</span></li>
+  {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
 <section class="sav">
   <div class="keret">
     <h2>Van egy régi fotód vagy története a Pecérről?</h2>

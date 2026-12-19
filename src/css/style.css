@@ -101,3 +101,7 @@ article.szoveg { padding: 1rem 0 3rem; }
 .szoveg table { border-collapse: collapse; margin: 1rem 0; }
 .szoveg th, .szoveg td { padding: .35em 1em; border-bottom: 1px solid rgb(59 35 20 / .2); text-align: left; }
 .szoveg blockquote { margin: 1rem 0; padding: .5rem 1rem; border-left: 4px solid #c98a00; font-style: italic; }
+
+.cikkek { list-style: none; padding: 0; }
+.cikkek li { background: #fff; border-radius: var(--kerek); padding: 1rem 1.2rem; margin-bottom: .8rem; box-shadow: 0 2px 10px rgb(59 35 20 / .07); }
+.cikkek a { font-weight: 600; font-size: 1.15rem; }
