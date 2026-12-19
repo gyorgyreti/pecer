@@ -1,11 +1,17 @@
 ---
 title: Fehérvasárnapi határjárás
-idoszak: Fehérvasárnap, a húsvét utáni vasárnapon
+idoszak: Fehérvasárnap, a húsvét utáni vasárnapon, délelőtt
 sorrend: 1
-leiras: Közös séta a völgy határában húsvét után.
+leiras: Közös séta a völgyet ölelő gerinceken, ahol megismerjük egymást, a földeket és a táj múltját.
 borito: /img/galeria/kereszt-tavasz-2024.jpg
 ---
 
-Húsvét utáni vasárnap, fehérvasárnapon közösen bejárjuk a Pecér határát. A séta jó alkalom arra, hogy a tél után újra találkozzunk, megnézzük, hogyan indul a tavasz a szőlőkben, és együtt töltsünk egy délelőttöt a völgyben.
+Sok helyen élő hagyomány, hogy húsvét után, fehérvasárnapon a helyben lakók és a földtulajdonosok együtt megkerülik a határt: számba veszik, mi hogy áll, latolgatják a várható termést és az időjárást, és megosztják egymással, amit tudnak. A Pecérben 2025-ben indítottuk újra ezt a hagyományt, 2026-ban már másodszor jártuk körbe a völgyet.
 
-A pontos időpontot és a találkozás helyét minden évben a [Facebook-csoportban]({{ site.facebook }}) hirdetjük meg.
+**Az útvonal:** az Y elágazásból indulunk, és bejárjuk a völgyet ölelő gerinceket (Bakancsos, Pincegádor, Mélyvölgy, Pecér-tető), majd a völgytalp útjait. Útközben szó esik arról, mire szolgált egykor a diósgyőri uradalomnak ez a kis szeglete, és mit árulnak el a térképek furcsa dűlőnevei a régi tájhasználatról. Közben gyógynövényeket és ehető vadnövényeket is gyűjtünk, ezekből bőven akad a környéken.
+
+**Kiknek szól?** Elsősorban a környékbeli föld- és pincetulajdonosoknak és családjuknak. Nem turistaprogram: az a célja, hogy jobban megismerjük egymást, egymás birtokait és gazdálkodását, és az idősebb gazdáktól minél többet tanulhassunk.
+
+**Jó tudni:** a teljes kör legalább 3 óra, de félúton bárki leereszkedhet a völgybe. Hozz enni- és innivalót!
+
+Az időpontot minden évben a [Facebook-csoportban]({{ site.facebook }}) hirdetjük meg, ott lehet jelentkezni is.

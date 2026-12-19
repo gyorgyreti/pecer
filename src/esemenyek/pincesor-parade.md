@@ -1,18 +1,23 @@
 ---
-title: Pincesor parádé
-idoszak:
+title: Pecérvölgyi Pincesor Parádé
+idoszak: Évente egyszer, egész napos családi nap
 sorrend: 3
-leiras: Nyitott pincék, főzőverseny, borverseny, zene és mulatság a pincesoron.
+leiras: Egész napos családi nap zenével, gasztroplaccal, kézművesekkel és gyerekprogramokkal.
 borito: /img/galeria/kereszt-mindenszentek-2023.jpg
 ---
 
-A Pecér legnagyobb mulatsága: a pincék ajtaja nyitva, a pincesoron végig lehet kóstolni a völgy borait, este pedig zenével és tánccal megy a mulatság.
+A Pecér legnagyobb ünnepe, egész napos családi nap a pincesoron. Az elsőt 2023 tavaszán tartottuk, 2024 szeptemberében már a harmadik Parádét rendeztük.
 
 **Ami várható:**
 
-- főzőverseny
-- borverseny
-- borkóstolás a pincéknél
-- élőzene és mulatós hangulat
+- megnyitó a keresztnél, koszorúzással
+- koncertek és zenei produkciók
+- gasztroplacc: helyi vendéglősök főznek, a kaja mellé zene szól
+- kézműves árusok vására
+- népi gyógyászati bemutató
+- egész nap ugrálóvár és lovaglás a gyerekeknek
+- kóstold meg a völgy borait!
 
-A részleteket és az időpontot a [Facebook-csoportban]({{ site.facebook }}) hirdetjük meg.
+**Támogatás:** a költségeket a helyi szervezők előlegezik meg, ezért karszalaggal, ajánlott adományért lehet részt venni (14 év alatt ingyenes). Ami a költségek után megmarad, azt a Pecérvölgy szépítésére fordítjuk. Sütemény-, ital- és tombolafelajánlásokat is szívesen fogadunk.
+
+Az idei időpontot és a programot a [Facebook-csoportban]({{ site.facebook }}) hirdetjük meg.

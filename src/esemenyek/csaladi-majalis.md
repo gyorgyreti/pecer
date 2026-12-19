@@ -1,18 +1,18 @@
 ---
 title: Családi majális
-idoszak: Tavasszal
+idoszak: Tavasszal, április végén
 sorrend: 2
-leiras: Főzőverseny, borverseny és programok az egész családnak.
+leiras: Tavaszi családi nap a völgyben főzőversennyel, borversennyel és zenével.
 borito: /img/galeria/kereszt-tavasz-2024.jpg
 ---
 
-Tavasszal családi majálisra hívjuk a völgy lakóit, a pincetulajdonosokat és mindenkit, aki kíváncsi a Pecérre.
+Tavasszal családi majálisra hívjuk a völgy lakóit, a pincetulajdonosokat és mindenkit, aki szereti a Pecért. A 2026-os majálisról a résztvevők azt írták, hogy „az eddigi legjobb buli volt”.
 
 **A programból:**
 
-- főzőverseny: bográcsok, kondérok, a völgy legjobb szakácsai
-- borverseny: a pecéri gazdák borai mérettetnek meg
-- programok a gyerekeknek
-- zene és beszélgetés
+- főzőverseny
+- borverseny a pecéri gazdák boraiból
+- koncertek, zene
+- gyerekprogramok
 
-A meghívót és a nevezés részleteit a [Facebook-csoportban]({{ site.facebook }}) találod.
+A meghívót és a részleteket a [Facebook-csoportban]({{ site.facebook }}) találod.
