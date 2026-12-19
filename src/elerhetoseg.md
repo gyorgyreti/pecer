@@ -22,6 +22,11 @@ alcim: Merre van a Pecér, és hogyan érhetsz el minket
 
 ## Megközelítés
 
+<figure class="kep-jobb">
+  <img src="/img/galeria/kereszt-telen.jpg" alt="Fakereszt a havas völgyben, rajta az „Isten óvd a Pecért” felirat" width="1200" height="1604" loading="lazy">
+  <figcaption>A kereszt télen</figcaption>
+</figure>
+
 A Pecér Miskolc-Diósgyőrben, a Pecérvölgyben található. Találkozási pontnak a völgyben álló **keresztet** ajánljuk, ezt mindenki ismeri (Pecérvölgy 2 környéke, a Pecér dűlő és a Pecérvölgy utca találkozásánál).
 
 <span class="ellenorizendo">A megközelítés részletei (busz, parkolás) még kiegészítendők.</span>

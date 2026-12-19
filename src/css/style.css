@@ -108,3 +108,9 @@ article.szoveg { padding: 1rem 0 3rem; }
 .szoveg figure.terkep { margin: 1.5rem 0; }
 .szoveg figure.terkep img { width: 100%; height: auto; border-radius: var(--kerek); box-shadow: 0 2px 10px rgb(59 35 20 / .12); }
 .szoveg figure.terkep figcaption { font-size: .9rem; color: var(--halvany); margin-top: .4rem; }
+
+.kep-jobb { float: right; width: min(280px, 45%); margin: 0 0 1rem 1.5rem; }
+.kep-jobb img { border-radius: var(--kerek); }
+.kep-jobb figcaption { font-size: .9rem; color: var(--halvany); margin-top: .3rem; }
+.terkep { clear: both; }
+@media (max-width: 560px) { .kep-jobb { float: none; width: 100%; margin: 1rem 0; } }

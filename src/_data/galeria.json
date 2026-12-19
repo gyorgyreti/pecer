@@ -1,8 +1,24 @@
 {
   "kepek": [
-    { "kep": "/img/galeria/pincesor.svg", "felirat": "A pincesor alkonyatkor (illusztráció, valódi fotóra cserélendő)" },
-    { "kep": "/img/galeria/szuret.svg", "felirat": "Szüret a domboldalon (illusztráció, valódi fotóra cserélendő)" },
-    { "kep": "/img/galeria/tel.svg", "felirat": "Téli este a völgyben (illusztráció, valódi fotóra cserélendő)" },
-    { "kep": "/img/galeria/tarsasag.svg", "felirat": "Baráti társaság a pince előtt (illusztráció, valódi fotóra cserélendő)" }
+    {
+      "kep": "/img/galeria/kereszt-telen.jpg",
+      "felirat": "A kereszt télen, „Isten óvd a Pecért” felirattal"
+    },
+    {
+      "kep": "/img/galeria/pincesor.svg",
+      "felirat": "A pincesor alkonyatkor (illusztráció, valódi fotóra cserélendő)"
+    },
+    {
+      "kep": "/img/galeria/szuret.svg",
+      "felirat": "Szüret a domboldalon (illusztráció, valódi fotóra cserélendő)"
+    },
+    {
+      "kep": "/img/galeria/tel.svg",
+      "felirat": "Téli este a völgyben (illusztráció, valódi fotóra cserélendő)"
+    },
+    {
+      "kep": "/img/galeria/tarsasag.svg",
+      "felirat": "Baráti társaság a pince előtt (illusztráció, valódi fotóra cserélendő)"
+    }
   ]
 }
