@@ -1,28 +1,48 @@
 ---
 layout: layouts/oldal.njk
 title: A Pecér története
-alcim: Több száz év a völgyben, amit most kezdünk összegyűjteni
+alcim: Királyi vadászkutyák, pálos barátok és pincék a Baráthegy árnyékában
 ---
 
 <div class="figyelem">
 
-**Ez az oldal még készül.** Az alábbi szöveg általános, a miskolci szőlő- és borkultúráról szóló ismereteken alapul. A Pecérre vonatkozó konkrét adatokat (évszámok, nevek, események) még ellenőrizni és pontosítani kell. A bizonytalan állításokat <span class="ellenorizendo">így jelöljük</span>.
+**Ez az oldal folyamatosan bővül.** Amit forrással alá tudunk támasztani, azt a bekezdés végén megjelöljük ([1], [2] …), a források listája az oldal alján van. A hagyományon, szájhagyományon alapuló vagy még ellenőrizetlen állításokat <span class="ellenorizendo">így jelöljük</span>. Fontos tudni: a Pecér-völgy pincéiről a miskolci pincetulajdonosok egyesülete sem talált hiteles, részletes leírást [1], úgyhogy a történet nagy része még megírásra vár.
 
 </div>
 
-## Szőlő és bor Miskolc dombjain
+## Hol van a Pecér?
 
-Miskolc évszázadokon át jelentős bortermelő város volt. A város körüli dombokon, így az Avason és a környező völgyekben kiterjedt szőlőskertek és pincesorok alakultak ki. A miskolci szőlőbirtoklásnak már a 16. századból is vannak írásos nyomai.
+A Pecér-völgy Diósgyőrben, a Baráthegy északi oldalán fekszik. A diósgyőri vár tornyából a lakótelep szalagházai felé nézve a Baráthegy mögött látszik [1]. A hegy déli oldalán évszázadok óta szőlő terem, az északi oldala maga a Pecér-völgy [1]. A völgy ma is Pecérvölgy néven szerepel a címekben.
 
-<span class="ellenorizendo">A Pecér-völgy szőlőművelésének kezdete valószínűleg szintén több száz évre nyúlik vissza, de ezt forrásokkal még alá kell támasztani.</span>
+Diósgyőr sokáig önálló település volt, csak 1945. január 1-jén lett Miskolc része, a „Nagy-Miskolc” létrehozásakor [4]. A Pecér története tehát elsősorban Diósgyőr, a vár és a pálos kolostor történetéhez kötődik, és csak később a miskolcihoz.
+
+## Honnan kapta a nevét?
+
+A *pecér* régi magyar szó, a kutyákra, főleg a vadászkutyákra felügyelő embert jelentette (innen a mai „sintér” értelmű *kutyapecér* is). A helyi hagyomány szerint a völgy nevét a királyi pecérekről kapta:
+
+> A király pecérei a mai is Pecér néven nevezett völgyben laktak kutyáival együtt. [2]
+
+Ugyanez a forrás azt is írja, hogy <span class="ellenorizendo">Mátyás király a völgyben lakóházat és földbirtokot adományozott a főpecérnek</span> [2]. A Miskolczi Pincék Asztaltársasága is úgy tudja, hogy valamikor itt tartották és idomították a nagy vadászatokhoz használt kutyákat [1].
+
+A háttér hihető: a diósgyőri vár I. (Nagy) Lajos király idején élte fénykorát, és a király a vár közelében, a Csanyikban és környékén nagy vadaskertet tartott [1] [2]. A vadakat gyűjtő hely emlékét ma is őrzi a Királyasztal helynév [1]. <span class="ellenorizendo">Korabeli oklevelet, amely a Pecér nevet és a pecérek itt lakását közvetlenül igazolná, még nem találtunk.</span>
+
+## A barátok hegye és a pálosok
+
+A Pecér szomszédja, a Baráthegy a nevét a pálos szerzetesekről kapta. A diósgyőri pálos kolostort Ákos nembeli István nádor alapította a 13. század végén [1] [4], és a szerzetesek 1313 óta birtokolták a környéket [2]. A kolostor a középkor során kiterjedt gazdálkodást folytatott, a 18. századi leírások már említik a Pálos-pincét [1].
+
+A pálosok a hegyoldalban a szőlő és a bor tárolására alkalmas pincéket alakítottak ki [2]. <span class="ellenorizendo">A környéken máig él a legenda, hogy a pincékből ismeretlen helyre vezető alagutak nyílnak, és a „fehér barátok” a hegy gyomrában is közlekedtek</span> [2]. A kolostort 1526-ban és 1549-ben is feldúlták, a 18. században a pálosok helyreállították, végül II. József feloszlatta a rendet [1].
+
+## Szőlő és bor Miskolc és Diósgyőr dombjain
+
+Miskolc évszázadokon át jelentős bortermelő város volt. A 16. századi tizedjegyzékek szerint a városban 14 bortermő hegy (promontorium) volt, és ezek neve ma is él a földrajzi nevekben [3]. A diósgyőri várnak ugyanakkor kevés saját kezelésű szőlője volt [3]. <span class="ellenorizendo">Hogy a Pecér-völgy mikor lett szőlőhegy és pincesor, és szerepel-e a régi tizedjegyzékekben, még kutatandó.</span>
 
 ## A pincék és présházak
 
-A völgy oldalába vájt pincék a bor tárolására, a présházak pedig a szüret utáni munkára szolgáltak. <span class="ellenorizendo">Hogy a mai pincék közül melyik a legrégebbi, és mikor épültek, azt még nem tudjuk.</span>
+A völgy oldalába vájt pincék a bor tárolására, a présházak a szüret utáni munkára szolgáltak. Hogy évszázadok óta álltak itt borpincék, azt helyi írások is említik [5]. <span class="ellenorizendo">Hogy a mai pincék közül melyik a legrégebbi, és mikor épültek, azt még nem tudjuk.</span>
 
 ## A filoxéra és a 20. század
 
-A 19. század végén a filoxéra (szőlőgyökértetű) Magyarország-szerte, így Miskolc környékén is elpusztította a szőlők nagy részét. <span class="ellenorizendo">Hogy ez pontosan hogyan érintette a Pecért, és mi történt a völgyben a 20. század során, még kutatandó.</span>
+A 19. század végén a filoxéra (szőlőgyökértetű) Magyarország-szerte, így Miskolc környékén is elpusztította a szőlők nagy részét. <span class="ellenorizendo">Hogy ez pontosan hogyan érintette a Pecért, és mi történt a völgyben a 20. század során (például a diósgyőri gyárak és lakótelepek építése idején), még kutatandó.</span>
 
 ## A mai Pecér
 
@@ -30,11 +50,19 @@ Ma a Pecér telkek, pincék és baráti társaságok völgye, ahol a hétvégék
 
 ## Segíts összerakni a történetet!
 
-Ha tudsz valamit a völgy múltjáról, van régi fotód, térképed vagy családi történeted, [írj nekünk](/elerhetoseg/).
+Ha tudsz valamit a völgy múltjáról, van régi fotód, térképed, telekkönyvi adatod vagy családi történeted, [írj nekünk](/elerhetoseg/). Különösen érdekel minket, ki tud a pincék építési idejéről, a régi tulajdonosokról és a pecérek hagyományáról.
 
-### Hol érdemes kutatni?
+### Hol érdemes tovább kutatni?
 
-- A Herman Ottó Múzeum kiadványai, például Gyulai Éva: *Szőlőbirtoklás Miskolcon a 16. században* (Officina Musei 3., 1995), [elérhető a Hungaricanán](https://library.hungaricana.hu/hu/view/MEGY_BAZE_Om_03/?pg=153)
+- A Herman Ottó Múzeum kiadványai a [Hungaricanán](https://library.hungaricana.hu/), például Gyulai Éva szőlőbirtoklásról szóló tanulmánya [3]
 - A Miskolci Levéltár (Borsod-Abaúj-Zemplén Vármegyei Levéltár) régi telekkönyvei és térképei
 - Régi katonai felmérések térképei a [Mapire](https://mapire.eu/) oldalon
 - A völgy idősebb lakóinak és pincetulajdonosainak emlékei
+
+## Források
+
+1. Miskolczi Pincék Asztaltársasága: [Diósgyőr – Pecérvölgyi pincesor](http://miskolcipince.hu/index.php/pincesorok-leirasa/52-pecervoelgyi-pincesor) (megtekintve 2026. december 19.)
+2. Mit Miskolc adhatott blog: [Miskolci helynevek – Felsőgyőr, a fehér barátok útja](https://miskolcadhatott.hu/miskolci-helynevek-felsogyor/) (helytörténeti blog, megtekintve 2026. december 19.)
+3. Gyulai Éva: *Szőlőbirtoklás Miskolcon a 16. században.* Officina Musei 3. Herman Ottó Múzeum, Miskolc, 1995, [150–153. o., Hungaricana](https://library.hungaricana.hu/hu/view/MEGY_BAZE_Om_03/?pg=150)
+4. Wikipédia: [Diósgyőr](https://en.wikipedia.org/wiki/Di%C3%B3sgy%C5%91r) (angol nyelvű szócikk)
+5. Mit Miskolc adhatott blog: [Kirándulás a pálosok útján](https://miskolcadhatott.hu/kirandulas-a-baratok-utjan/)
