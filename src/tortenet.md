@@ -20,20 +20,20 @@ Diósgyőr sokáig önálló település volt, csak 1945. január 1-jén lett Mi
 
 A *pecér* nagyon régi magyar szó. Már 1209-ben felbukkan *pezer* alakban, eredeti jelentése vadászkutyák gondozója, kutyapásztor volt. Később a jelentése megváltozott, és a gyepmestert, sintért is így hívták (innen a ma ismert *kutyapecér*) [6].
 
-A diósgyőri Pecér helynév a nyelvészeti kutatás szerint ebből a *pecér* ’kutyagondozó’ jelentésű szóból ered, és **1343-tól adatolható** [9]. A források évszázadokon át többféle írásmóddal említik [9]:
+A diósgyőri Pecér helynév a nyelvészeti kutatás szerint ebből a *pecér* ’kutyagondozó’ jelentésű szóból ered, és már **1343-ban** felbukkan egy oklevélben *Pescheer* alakban [9] [11]. A források évszázadokon át többféle írásmóddal említik:
 
 <div class="nevalakok">
 
 | Év | Névalak |
 |---|---|
-| 1343 | első ismert említés |
+| 1343 | *Pescheer* (első ismert említés) |
 | 1578 | *Pecher* |
 | 1619 | *Pechér* |
 | 1738 | *Peczér* |
 
 </div>
 
-A tanulmány szerint a név talán a királyi udvar diósgyőri várbeli tartózkodásához köthető [9]. A 19. századi kataszteri térképen *Peczér* néven szerepel, a Baráthegy és a Fazekas között, a völgy aljában sűrűn sorakozó épületekkel:
+Várnai Judit Szilvia szerint a név valószínűleg a királyi udvar akkoriban rendszeressé váló diósgyőri tartózkodásával függ össze [11]. A tanulmány a Pecért azok közé a diósgyőri helynevek közé sorolja, amelyek az ott lakó emberekre utalnak, itt egy foglalkozásra. Hasonló a szomszédos szőlőhegyek neve is: a Bakos egy személynévből ered (1484-től adatolható), az Erenyő pedig Ernye bán, a vár és környéke 13. századi birtokosának nevét őrzi [11]. A 19. századi kataszteri térképen *Peczér* néven szerepel, a Baráthegy és a Fazekas között, a völgy aljában sűrűn sorakozó épületekkel:
 
 <figure class="terkep">
   <a href="/img/tortenet/peczer-kataszteri-terkep.jpg"><img src="/img/tortenet/peczer-kataszteri-terkep.jpg" alt="Régi kataszteri térkép részlete: középen a Peczér felirat, körülötte Baráthegy, Bokancs, Taknyos, Farkasség, Fazekas és Kankós dűlők, a völgyben sűrűn sorakozó épületekkel" loading="lazy"></a>
@@ -74,6 +74,10 @@ Diósgyőrben is a 16. századtól vannak adataink. 1578-ban Diósgyőr határá
 
 A hegyek rendjére a **hegybíró** ügyelt: ő rendezte a gazdák vitás ügyeit és a közös teendőket. A **csőszök**, kerülők fokossal és tarisznyával járták a hegyoldalakat, zimankós időben kunyhóból lesték a rájuk bízott területet, és elfogták vagy jelentették a tolvajokat [7].
 
+## A dézsmaszedő hely
+
+<span class="ellenorizendo">A helyi hagyomány szerint a ma Pecér-völgyi „Y-elágazásnak” nevezett hely a diósgyőri uradalom fontos dézsmaszedő (dézsmamegállító) helye volt. Szüretkor itt kellett leadni az első préselés kilencedét vagy a borjáradékot, az éppen aktuális birtokviszonyok szerint a királynak, a földesúrnak vagy az egyháznak.</span> Ehhez még nem találtunk írott forrást.
+
 ## A pincék és présházak
 
 A borok tárolására pincéket ástak a hegyoldalba, eléjük pedig présházat építettek a szüret eszközeinek. Diósgyőrben **a legtöbb pince a Pecér-völgyben volt, és ma is itt van** [7]. <span class="ellenorizendo">Egy 1824-es térkép szerint 46 pince vagy présház állt itt (a forrás szövege ezen a ponton olvashatatlan, ezért a pontos jelentése bizonytalan)</span> [7]. Hogy évszázadok óta álltak itt borpincék, azt helyi írások is említik [5]. <span class="ellenorizendo">Hogy a mai pincék közül melyik a legrégebbi, és mikor épültek, azt még nem tudjuk.</span>
@@ -109,3 +113,4 @@ Ha tudsz valamit a völgy múltjáról, van régi fotód, térképed, telekköny
 8. Fölföldy Sándor: *Diósgyőri mondák-regék.* Diósgyőr, 1934. (A Pecér és a Királyasztala mondája.)
 9. Diósgyőr középmagyar kori helyneveinek nyelvi elemzése. *Magyar Nyelvjárások* XXXIX. (A Debreceni Egyetem Magyar Nyelvtudományi Tanszékének évkönyve), Debrecen, 2001, 147–158. o. A *Pecér* szócikk hivatkozásai: MNyj. 38: 453; FNESz. II, 328.
 10. Mit Miskolc adhatott (Facebook-oldal): bejegyzés a Királyasztalról és a Fölföldy-mondáról, 2026. december.
+11. Várnai Judit Szilvia: Ómagyar kori helynevek Diósgyőr határában. *Magyar Nyelvjárások* XXXVIII. (A Debreceni Egyetem Magyar Nyelvtudományi Tanszékének évkönyve), Debrecen, 2000, 451–456. o. A *Pecér* szócikk hivatkozásai: AP. 560; FNESz. II, 328; Borsod 44.
