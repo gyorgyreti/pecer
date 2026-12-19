@@ -78,7 +78,7 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin-top: 1.6em; }
 
 /* Szöveges oldalak */
 article.szoveg { padding: 1rem 0 3rem; }
-.borito { border-radius: var(--kerek); margin: 1.5rem 0; }
+.borito { border-radius: var(--kerek); margin: 1.5rem 0; width: 100%; max-height: 460px; object-fit: cover; }
 .figyelem { background: #fff6d6; border-left: 5px solid #e0a800; padding: .2rem 1.2rem; border-radius: 8px; margin: 1.5rem 0; }
 .ellenorizendo { background: #fff2b3; border-bottom: 2px dotted #c98a00; }
 .minta-cimke { display: inline-block; background: #e0a800; color: #2b211a; font-family: var(--torzs); font-size: .7rem; font-weight: 700; letter-spacing: .08em; padding: .1em .5em; border-radius: 4px; vertical-align: middle; }

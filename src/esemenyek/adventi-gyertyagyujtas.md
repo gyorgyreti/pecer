@@ -3,7 +3,12 @@ title: Adventi gyertyagyújtások
 idoszak: Advent minden szombatján, 17 órától
 sorrend: 3
 leiras: Szombat esténként gyertyagyújtás, forralt bor, házi sütemény és baráti beszélgetés.
-borito: /img/galeria/kereszt-telen.jpg
+borito: /img/esemenyek/advent-tabla.jpg
+kepek:
+  - kep: /img/esemenyek/advent-tabla.jpg
+    felirat: Adventi díszbe öltöztetett hirdetőtábla a pincesoron
+  - kep: /img/galeria/kereszt-telen.jpg
+    felirat: A kereszt télen
 ---
 
 Adventre ünnepi díszbe öltözik a pincesor, és advent minden hétvégéjén összegyűlünk gyertyát gyújtani. A családosokra és a dolgozókra tekintettel nem vasárnap, hanem **szombaton, 17 órától** tartjuk, így senkinek sem kell sietnie haza.

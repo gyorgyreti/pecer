@@ -3,7 +3,16 @@ title: Fehérvasárnapi határjárás
 idoszak: Fehérvasárnap, a húsvét utáni vasárnapon, délelőtt
 sorrend: 1
 leiras: Közös séta a völgyet ölelő gerinceken, ahol megismerjük egymást, a földeket és a táj múltját.
-borito: /img/galeria/kereszt-tavasz-2024.jpg
+borito: /img/esemenyek/hatarjaras-ret.jpg
+kepek:
+  - kep: /img/esemenyek/hatarjaras-ret.jpg
+    felirat: Rét a 2025-ös határjárás útján
+  - kep: /img/esemenyek/hatarjaras-sarga-viragok.jpg
+    felirat: Tavaszi sárga virágok a határjárás útján
+  - kep: /img/esemenyek/hatarjaras-sarga-virag-kozel.jpg
+    felirat: Sárga virágok közelről
+  - kep: /img/esemenyek/hatarjaras-erdei-noveny.jpg
+    felirat: Tavaszi erdei növények a völgy oldalában
 ---
 
 Sok helyen élő hagyomány, hogy húsvét után, fehérvasárnapon a helyben lakók és a földtulajdonosok együtt megkerülik a határt: számba veszik, mi hogy áll, latolgatják a várható termést és az időjárást, és megosztják egymással, amit tudnak. A Pecérben 2025-ben indítottuk újra ezt a hagyományt, 2026-ban már másodszor jártuk körbe a völgyet.
