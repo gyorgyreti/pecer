@@ -50,7 +50,7 @@ A diósgyőri hagyomány szerint Mátyás király vadászatai idején a királyi
 
 A monda szerint Mátyás király szívesen vadászott Diósgyőr erdeiben, és vadkanvadászatain a pecérek bámulatosan idomított kutyákkal hajtották a vadat. Hogy a kutyák munkáját lássák, sok külföldi vendég is eljött. A pecérek nélkülözhetetlenek voltak, mégsem lakhattak a várban: a várárkon túl, a völgyben kellett letelepedniük.
 
-Egy nagy vadászat után a király a vendégeivel a **Királyasztala** nevű forrásnál ebédelt. A főpecér a király kedvenc kutyájával nem messze járt, amikor az eb eltépte a szíját, a megterített asztalhoz rohant, és elkapta a király helyére tett pecsenyét. Mire a főpecér utolérte, a kutya már megette, és néhány lépés múlva kimúlt: a pecsenye mérgezett volt. A főpecér titokban elmondta a királynak, mi történt. Mátyás megtiltotta, hogy bárkinek szóljon róla, így sosem derült ki, melyik külföldi vendég akarta megmérgezni. Hálából a király **a mai Pecér-völgyben adományozott a főpecérnek lakóházat és földbirtokot** [8].
+Egy nagy vadászat után a király a vendégeivel a **Királyasztala** nevű forrásnál ebédelt. (A Királyasztal a mai Majális park helyén volt, ahol a vadászatok után a lakomákat tartották [10].) A főpecér a király kedvenc kutyájával nem messze járt, amikor az eb eltépte a szíját, a megterített asztalhoz rohant, és elkapta a király helyére tett pecsenyét. Mire a főpecér utolérte, a kutya már megette, és néhány lépés múlva kimúlt: a pecsenye mérgezett volt. A főpecér titokban elmondta a királynak, mi történt. Mátyás megtiltotta, hogy bárkinek szóljon róla, így sosem derült ki, melyik külföldi vendég akarta megmérgezni. Hálából a király **a mai Pecér-völgyben adományozott a főpecérnek lakóházat és földbirtokot** [8].
 
 <span class="ellenorizendo">Ez monda, nem történeti forrás: arra nincs bizonyíték, hogy valóban Mátyás pecérei laktak itt, vagy hogy az adomány megtörtént.</span> A legenda viszont szépen összecseng a helynév eredetével és Diósgyőr királyi vadászati múltjával, és valószínűleg innen ered a többi helyi írásban is visszatérő Mátyás-kori adomány története.
 
@@ -108,3 +108,4 @@ Ha tudsz valamit a völgy múltjáról, van régi fotód, térképed, telekköny
 7. (balázs): Diósgyőri meditációk. Osztályozták a hegyeket. *Déli Hírlap*, 23. évf. 207. sz., 1991. szeptember.
 8. Fölföldy Sándor: *Diósgyőri mondák-regék.* Diósgyőr, 1934. (A Pecér és a Királyasztala mondája.)
 9. Diósgyőr középmagyar kori helyneveinek nyelvi elemzése. *Magyar Nyelvjárások* XXXIX. (A Debreceni Egyetem Magyar Nyelvtudományi Tanszékének évkönyve), Debrecen, 2001, 147–158. o. A *Pecér* szócikk hivatkozásai: MNyj. 38: 453; FNESz. II, 328.
+10. Mit Miskolc adhatott (Facebook-oldal): bejegyzés a Királyasztalról és a Fölföldy-mondáról, 2026. december.
