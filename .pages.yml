@@ -1,0 +1,90 @@
+# Pages CMS beállítás (https://pagescms.org): böngészős szerkesztő a weboldalhoz.
+media:
+  input: src/img
+  output: /img
+
+content:
+  - name: rendezvenyek
+    label: Rendezvények
+    type: collection
+    path: src/rendezvenyek
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date]
+      primary: title
+      sort: [date]
+    fields:
+      - { name: title, label: Cím, type: string, required: true }
+      - { name: date, label: Dátum, type: date, required: true }
+      - { name: ido, label: Időpont (pl. 17:00-tól), type: string }
+      - { name: helyszin, label: Helyszín, type: string }
+      - { name: leiras, label: Rövid leírás (a kártyán jelenik meg), type: text }
+      - { name: borito, label: Borítókép, type: image }
+      - name: kepek
+        label: Képek (galéria)
+        type: object
+        list: true
+        fields:
+          - { name: kep, label: Kép, type: image }
+          - { name: felirat, label: Képaláírás, type: string }
+      - { name: minta, label: Minta tartalom (kitalált), type: boolean, default: false }
+      - { name: body, label: Szöveg, type: rich-text }
+
+  - name: pincek
+    label: Pincék és társaságok
+    type: collection
+    path: src/pincek
+    filename: "{primary}.md"
+    view:
+      fields: [title, tipus]
+    fields:
+      - { name: title, label: Név, type: string, required: true }
+      - name: tipus
+        label: Típus
+        type: select
+        options:
+          values: [Borospince, Baráti társaság, Borosgazda, Telek, Egyéb]
+      - { name: leiras, label: Rövid leírás, type: text }
+      - { name: kep, label: Kép, type: image }
+      - { name: kapcsolat, label: Kapcsolat, type: string }
+      - { name: minta, label: Minta tartalom (kitalált), type: boolean, default: false }
+      - { name: body, label: Bemutatkozás, type: rich-text }
+
+  - name: tortenet
+    label: Történet oldal
+    type: file
+    path: src/tortenet.md
+    fields:
+      - { name: layout, type: string, hidden: true, default: layouts/oldal.njk }
+      - { name: title, label: Cím, type: string }
+      - { name: alcim, label: Alcím, type: string }
+      - { name: body, label: Szöveg, type: rich-text }
+
+  - name: galeria
+    label: Galéria
+    type: file
+    path: src/_data/galeria.json
+    format: json
+    fields:
+      - name: kepek
+        label: Képek
+        type: object
+        list: true
+        fields:
+          - { name: kep, label: Kép, type: image }
+          - { name: felirat, label: Képaláírás, type: string }
+
+  - name: beallitasok
+    label: Alapadatok (név, elérhetőség)
+    type: file
+    path: src/_data/site.json
+    format: json
+    fields:
+      - { name: nev, label: Oldal neve, type: string }
+      - { name: szlogen, label: Szlogen (főoldali cím), type: string }
+      - { name: leiras, label: Leírás (keresőknek), type: text }
+      - { name: email, label: E-mail, type: string }
+      - { name: telefon, label: Telefon, type: string }
+      - { name: facebook, label: Facebook oldal címe, type: string }
+      - { name: cim, label: Cím / helyszín, type: string }
+      - { name: terkep_kereses, label: Térképes keresőszó, type: string }

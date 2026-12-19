@@ -1,0 +1,4 @@
+{
+  "layout": "layouts/rendezveny.njk",
+  "permalink": "/rendezvenyek/{{ page.fileSlug }}/"
+}

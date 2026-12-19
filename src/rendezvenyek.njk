@@ -1,0 +1,22 @@
+---
+layout: layouts/base.njk
+title: Rendezvények
+---
+{% set kozelgo = collections.rendezvenyek | jovobeli | reverse %}
+{% set korabbi = collections.rendezvenyek | multbeli %}
+<section class="oldal-fej">
+  <div class="keret">
+    <h1>Rendezvények</h1>
+    <p class="alcim">Szüret, pincenyitogató, karácsony és minden, ami összehozza a völgyet</p>
+  </div>
+</section>
+<section class="keret">
+  <h2>Közelgő</h2>
+  {% if kozelgo.length %}
+  <div class="kartyak">{% for r in kozelgo %}{% include "kartya.njk" %}{% endfor %}</div>
+  {% else %}<p>Jelenleg nincs meghirdetett rendezvény.</p>{% endif %}
+  {% if korabbi.length %}
+  <h2>Korábbi rendezvények</h2>
+  <div class="kartyak">{% for r in korabbi %}{% include "kartya.njk" %}{% endfor %}</div>
+  {% endif %}
+</section>
