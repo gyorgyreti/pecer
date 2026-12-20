@@ -34,6 +34,8 @@ Várnai Judit Szilvia szerint a név valószínűleg a királyi udvar akkoriban 
   <figcaption>A Peczér a Habsburg Birodalom 19. századi kataszteri térképén. Körülötte a Baráthegy, a Bokancs, a Taknyos, a Farkasség, a Fazekas és a Kankós dűlő.</figcaption>
 </figure>
 
+Van, aki másképp magyarázza a nevet: a völgyben csapadékos időben megduzzadó időszakos patak fut, és egy vélekedés szerint a kis vízfolyást jelentő *pece* szó is lehetett a névadó [12]. Ezt a magyarázatot nyelvészeti forrás eddig nem erősítette meg, a kutatók a kutyagondozó *pecér* szót tartják a név eredetének [9] [11].
+
 Nem nehéz elképzelni, hogy a névnek köze van a Diósgyőr környéki királyi vadászatokhoz. A diósgyőri vár I. (Nagy) Lajos király idején élte fénykorát, és a király a vár közelében, a Csanyikban és környékén nagy vadaskertet tartott [1] [2]. A vadakat gyűjtő hely emlékét ma is őrzi a Királyasztal helynév [1]. A Miskolczi Pincék Asztaltársasága is úgy tudja, hogy valamikor itt tartották és idomították a nagy vadászatokhoz használt kutyákat [1].
 
 ### A pecérek legendája
@@ -76,13 +78,25 @@ A helyi hagyomány szerint a ma Pecér-völgyi „Y-elágazásnak” nevezett he
 
 A borok tárolására pincéket ástak a hegyoldalba, eléjük pedig présházat építettek a szüret eszközeinek. Diósgyőrben **a legtöbb pince a Pecér-völgyben volt, és ma is itt van** [7]. Hogy évszázadok óta álltak itt borpincék, azt helyi írások is említik [5].
 
+A Pecérben nem a miskolci polgárok „svájci ház” jellegű borházai sorakoznak, hanem a falusias Diósgyőr népiesebb présházai, és akad köztük 19. századi is [12]. A hagyomány szerint innen szállították a bort a közeli tüdőkórház betegeinek, akiknek akkoriban mindennap járt egy pohár vörösbor [12].
+
+## A Márta-bánya és a Bánfolyás
+
+A völgy időszakos patakja eredetileg a mai Tömörkény utca felé folyt le, a 19. századi térképen a Bánfolyás utca és a Tömörkény utca közötti részt **Bánfolyásnak** nevezik [13]. A térkép elkészülte után nyitották meg itt a **Márta-bányát**. A lejtakna kialakításakor és a bányaművelés során a bányameddőt a bánya udvarára és környékére hordták, így 4-6 méter vastag réteg temette be a patak természetes medrét és a völgyből nyugat felé, a Bükk irányába vezető régi utat [13]. A bányát a 20. század derekán bezárták. Hogy a meddő alatt egykor út vezetett, azt ma már csak a vízáteresz jelzi, amely fölfelé haladva az első kanyar után látható [13].
+
 ## A filoxéra
 
 A 19. század végén a filoxéra (szőlőgyökértetű) Magyarország-szerte, így Miskolc környékén is elpusztította a szőlők nagy részét.
 
+## A közelmúlt
+
+Az elmúlt évtizedekben a völgy lassan, a gazdák közös munkájával fejlődött: kiépült a közvilágítás, bekerült a telefon, később az internet és a gáz, rendeződött a szemétszállítás, a posta és az utcaszámozás, és tanösvény is készült [14]. A tisztább völgyért sokat kellett dolgozni: 1999 tavaszán mintegy 100 tonna szemetet szállítottak el innen, ugyanazon a nyáron pedig 500 tonna salakkal javították az utakat [14].
+
+A völgy életét a víz is alakítja. Nagy esőzések után a patak gyorsan megárad, 1999-ben, 2006-ban és 2010-ben is villámárvíz söpört végig a völgyön. Ahogy a helyiek mondják: a Pecér-völgyben a víz az úr [14].
+
 ## A mai Pecér
 
-Ma a Pecér telkek, pincék és baráti társaságok völgye, ahol a hétvégék, a szüretek és az ünnepek összehozzák a közösséget.
+Ma a Pecér telkek, pincék és baráti társaságok völgye, ahol a hétvégék, a szüretek és az ünnepek összehozzák a közösséget. 2023. április 22-én, az első Pecér napon szentelték fel a völgy keresztjét, amely azóta a közös programok találkozóhelye [15].
 
 ## Segíts összerakni a történetet!
 
@@ -101,3 +115,7 @@ Ha tudsz valamit a völgy múltjáról, van régi fotód, térképed, telekköny
 9. Diósgyőr középmagyar kori helyneveinek nyelvi elemzése. *Magyar Nyelvjárások* XXXIX. (A Debreceni Egyetem Magyar Nyelvtudományi Tanszékének évkönyve), Debrecen, 2001, 147–158. o. A *Pecér* szócikk hivatkozásai: MNyj. 38: 453; FNESz. II, 328.
 10. Mit Miskolc adhatott (Facebook-oldal): bejegyzés a Királyasztalról és a Fölföldy-mondáról, 2026. december.
 11. Várnai Judit Szilvia: Ómagyar kori helynevek Diósgyőr határában. *Magyar Nyelvjárások* XXXVIII. (A Debreceni Egyetem Magyar Nyelvtudományi Tanszékének évkönyve), Debrecen, 2000, 451–456. o. A *Pecér* szócikk hivatkozásai: AP. 560; FNESz. II, 328; Borsod 44.
+12. Pecéresi gazdák Facebook-csoport: beszámoló az Északkeleti Átjáró Egyesület pecérvölgyi városi túrájáról, 2025. november 8.
+13. Pecéresi gazdák Facebook-csoport: hozzászólás a völgy patakjáról és a Márta-bányáról, 2025. november 8.
+14. Pecéresi gazdák Facebook-csoport: visszatekintő összefoglaló a völgy elmúlt évtizedeiről.
+15. Pecéresi gazdák Facebook-csoport: bejegyzések a kereszt felszenteléséről és az első Pecér napról, 2023.
