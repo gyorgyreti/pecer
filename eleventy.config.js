@@ -26,7 +26,7 @@ export default function (eleventyConfig) {
     let vege = content.slice(i);
     eleje = eleje.replace(/(?:\s*\[\d+\])+/g, (m) => {
       const szamok = m.match(/\d+/g);
-      return '<sup class="hiv">' + szamok.map((n) => `<a href="#forras-${n}" title="Forrás: ${n}.">${n}</a>`).join(", ") + "</sup>";
+      return '<sup class="hiv">' + szamok.map((n) => `<a href="#forras-${n}" title="Forrás: ${n}.">${n}</a>`).join(",") + "</sup>";
     });
     let n = 0;
     vege = vege.replace(/(<h2>Források<\/h2>\s*<ol>)([\s\S]*?)(<\/ol>)/, (all, a, lista, z) =>

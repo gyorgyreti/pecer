@@ -117,8 +117,9 @@ article.szoveg { padding: 1rem 0 3rem; }
 
 .bevezeto-tortenet { max-width: 760px; padding: 1rem 0 0; }
 /* Forráshivatkozások */
-sup.hiv { font-size: .68em; line-height: 0; margin-left: .1em; font-weight: 600; }
-sup.hiv a { text-decoration: none; color: var(--bor, #7b2d3b); }
-sup.hiv a:hover { text-decoration: underline; }
+sup.hiv { font-size: .6em; line-height: 0; margin-left: .08em; font-weight: 400; opacity: .7; }
+sup.hiv a { text-decoration: none; color: var(--halvany); }
+sup.hiv a:hover { color: var(--bor); }
+sup.hiv:hover { opacity: 1; }
 li[id^="forras-"]:target { background: #f6e7c8; border-radius: 4px; }
 html { scroll-padding-top: 5rem; }
