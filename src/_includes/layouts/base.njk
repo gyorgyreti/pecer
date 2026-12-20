@@ -61,5 +61,8 @@
       <p><a href="/elerhetoseg/">Elérhetőség</a>{% if site.email %} · <a href="mailto:{{ site.email }}">{{ site.email }}</a>{% endif %}</p>
     </div>
   </footer>
+  {%- if site.goatcounter %}
+  <script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  {%- endif %}
 </body>
 </html>

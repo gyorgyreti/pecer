@@ -95,6 +95,7 @@ content:
       - { name: terkep_kereses, label: Térképes keresőszó, type: string }
       - { name: kereszt_lat, label: Kereszt szélesség, type: number }
       - { name: kereszt_lon, label: Kereszt hosszúság, type: number }
+      - { name: goatcounter, label: "GoatCounter kód (látogatottság-számláló)", type: string }
 
   - name: megjelenesek
     label: Rólunk írták (sajtó)
