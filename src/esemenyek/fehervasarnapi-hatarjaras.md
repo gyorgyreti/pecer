@@ -17,8 +17,4 @@ kepek:
 
 Sok helyen élő hagyomány, hogy húsvét után, fehérvasárnapon a helyben lakók és a földtulajdonosok együtt megkerülik a határt: számba veszik, mi hogy áll, latolgatják a várható termést és az időjárást, és megosztják egymással, amit tudnak. A Pecérben 2025-ben indult újra ez a hagyomány, 2026-ban már másodszor járták körbe a völgyet.
 
-Az útvonal az Y elágazásból indul, és bejárja a völgyet ölelő gerinceket (Bakancsos, Pincegádor, Mélyvölgy, Pecér-tető), majd a völgytalp útjait. Útközben szó esik arról, mire szolgált egykor a diósgyőri uradalomnak ez a kis szeglete, és mit árulnak el a térképek furcsa dűlőnevei a régi tájhasználatról. Közben gyógynövényeket és ehető vadnövényeket is gyűjtenek a résztvevők, ezekből bőven akad a környéken.
-
-A séta elsősorban a környékbeli föld- és pincetulajdonosoknak és családjuknak szól. Nem turistaprogram: az a célja, hogy a helyi gazdák jobban megismerjék egymást, egymás birtokait és gazdálkodását, és az idősebbektől minél többet tanulhassanak.
-
-A teljes kör legalább 3 óra, de félúton le lehet ereszkedni a völgybe.
+A határjárás egy közös tavaszi séta a völgyet ölelő dombokon és a völgy útjain. Ilyenkor szóba kerül a környék múltja, a régi dűlőnevek és a táj egykori használata, a gazdák pedig megosztják egymással tapasztalataikat a földekről és a szőlőkről. Útközben gyógynövényeket és ehető vadnövényeket is gyűjteni szoktak, a séta pedig jó alkalom arra, hogy a völgy lakói jobban megismerjék egymást.
