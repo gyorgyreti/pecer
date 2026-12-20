@@ -6,7 +6,7 @@ alcim: Merre van a Pecér, és hogyan érhetsz el minket
 
 ## Kapcsolat
 
-A völgy közössége a Facebook-csoportban tartja a kapcsolatot, ott kérdezhetsz, és ott jelennek meg a friss hírek is.
+Ha kérdésed van, vagy szívesen megosztanál egy régi fotót, történetet a völgyről, írj e-mailt.
 
 
 {%- if site.email %}
@@ -15,9 +15,8 @@ A völgy közössége a Facebook-csoportban tartja a kapcsolatot, ott kérdezhet
 {%- if site.telefon %}
 - Telefon: {{ site.telefon }}
 {%- endif %}
-{%- if site.facebook %}
-- Facebook-csoport: [Pecér a Facebookon]({{ site.facebook }})
-{%- endif %}
+
+A telek- és pincetulajdonosoknak van egy zárt Facebook-csoportjuk is, ahol a völgy közös ügyeit intézik.
 
 ## Megközelítés
 

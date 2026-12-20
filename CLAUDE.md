@@ -18,6 +18,7 @@ Képek: `src/img/esemenyek/<nev>/` vagy `src/img/galeria/`, 1200-1600 px széles
 ## Szabályok
 
 - Ne találj ki tényeket a Pecér történetéről. Ami nincs forrással alátámasztva, azt `<span class="ellenorizendo">…</span>` jelöléssel írd, a kitalált példatartalmat `minta: true`-val.
+- A Facebook-csoport zárt, ne linkeld és ne emeld ki, legfeljebb említsd meg. Kapcsolat: a `site.email` cím.
 - Mások személyes adatait (telefonszám, cím) csak akkor tedd ki, ha a felhasználó kifejezetten kéri.
 - A Pages CMS beállítása a `.pages.yml`-ben van; új mezőnél azt is frissítsd.
 - Push előtt futtasd: `npm run build`.
