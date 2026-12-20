@@ -9,16 +9,6 @@ kepek:
     felirat: Családi majális a völgyben
 ---
 
-A Pecér legnagyobb ünnepe egy egész napos családi nap a völgyben, ahová a lakókat, a pincetulajdonosokat és mindenkit várunk, aki szereti a Pecért. Az első Pincesor Parádét 2023 tavaszán tartottuk, azóta minden évben összegyűlünk. A 2026-os tavaszi majálisról a résztvevők azt írták, hogy „az eddigi legjobb buli volt”.
+A Pecér legnagyobb közös ünnepe egy egész napos családi nap a völgyben, amely összehozza a lakókat, a pincetulajdonosokat, a családokat és a barátokat. Az első Pincesor Parádét 2023 tavaszán tartották, azóta tavaszi majálisként és pincesori parádéként is összegyűlt már a völgy.
 
-**Ami várható:**
-
-- megnyitó a keresztnél, koszorúzással
-- főzőverseny
-- borverseny a pecéri gazdák boraiból
-- koncertek és zene
-- gasztroplacc helyi vendéglősök főztjével
-- kézműves árusok vására
-- ugrálóvár, lovaglás és más programok a gyerekeknek
-
-Sütemény- és italfelajánlásokat szívesen fogadunk. Az idei időpontot és a programot a [Facebook-csoportban]({{ site.facebook }}) hirdetjük meg.
+Ilyenkor főzőverseny és borverseny szokott lenni, ahol a pecéri gazdák borai mérettetnek meg. Koncertek és zene teszik hangulatossá a napot, a gasztroplaccon helyi vendéglősök főztjét lehet megkóstolni, a kézműves árusok vására pedig a pincesor mentén kínálja portékáit. A gyerekeket ugrálóvár, lovaglás és más programok várják.
