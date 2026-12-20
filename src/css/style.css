@@ -114,3 +114,5 @@ article.szoveg { padding: 1rem 0 3rem; }
 .kep-jobb figcaption { font-size: .9rem; color: var(--halvany); margin-top: .3rem; }
 .terkep { clear: both; }
 @media (max-width: 560px) { .kep-jobb { float: none; width: 100%; margin: 1rem 0; } }
+
+.bevezeto-tortenet { max-width: 760px; padding: 1rem 0 0; }
