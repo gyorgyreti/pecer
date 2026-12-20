@@ -2,6 +2,7 @@
 layout: layouts/oldal.njk
 title: A Pecér története
 alcim: Királyi vadászkutyák, pálos barátok és pincék a Baráthegy árnyékában
+leiras: "A diósgyőri Pecér-völgy története: a név eredete a királyi pecérektől, a pálosok és a Baráthegy, szőlőművelés, pincék, a Márta-bánya és a közelmúlt."
 ---
 
 ## Hol van a Pecér?

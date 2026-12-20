@@ -2,6 +2,7 @@
 layout: layouts/oldal.njk
 title: Elérhetőség
 alcim: Merre van a Pecér, és hogyan érhetsz el minket
+leiras: "Hogyan juthatsz el a Pecér-völgybe Miskolc-Diósgyőrben: térkép a völgy keresztjéhez, útvonaltervezés és kapcsolat."
 ---
 
 ## Kapcsolat

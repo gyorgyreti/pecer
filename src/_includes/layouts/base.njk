@@ -3,8 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if title and page.url != "/" %}{{ title }} · {% endif %}{{ site.nev }}</title>
-  <meta name="description" content="{{ leiras or site.leiras }}">
+  {%- set oldalcim = seo_cim or ((title + " · " + site.nev) if (title and page.url != "/") else site.nev) %}
+  {%- set leiras_ = leiras or site.leiras %}
+  {%- set kanonikus = site.url + (page.url | url) %}
+  {%- set megosztokep = site.url + ((borito or "/img/galeria/kereszt-tavasz-2024.jpg") | url) %}
+  <title>{{ oldalcim }}</title>
+  <meta name="description" content="{{ leiras_ }}">
+  <link rel="canonical" href="{{ kanonikus }}">
+  <meta property="og:type" content="{{ "article" if borito else "website" }}">
+  <meta property="og:site_name" content="{{ site.nev }}">
+  <meta property="og:locale" content="hu_HU">
+  <meta property="og:title" content="{{ oldalcim }}">
+  <meta property="og:description" content="{{ leiras_ }}">
+  <meta property="og:url" content="{{ kanonikus }}">
+  <meta property="og:image" content="{{ megosztokep }}">
+  <meta name="twitter:card" content="summary_large_image">
+  {%- if page.url == "/" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {"@type": "WebSite", "name": "{{ site.nev }}", "url": "{{ kanonikus }}", "inLanguage": "hu"},
+      {"@type": "Place", "name": "Pecér-völgy", "alternateName": ["Pecérvölgy", "Pecér"], "description": "{{ leiras_ }}",
+       "address": {"@type": "PostalAddress", "addressLocality": "Miskolc", "addressRegion": "Borsod-Abaúj-Zemplén", "addressCountry": "HU", "streetAddress": "Pecérvölgy"},
+       "geo": {"@type": "GeoCoordinates", "latitude": {{ site.kereszt_lat }}, "longitude": {{ site.kereszt_lon }}},
+       "containedInPlace": {"@type": "Place", "name": "Diósgyőr, Miskolc"}}
+    ]
+  }
+  </script>
+  {%- endif %}
   <link rel="icon" href="/img/favicon.svg?v=2" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

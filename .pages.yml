@@ -61,6 +61,7 @@ content:
       - { name: layout, type: string, hidden: true, default: layouts/oldal.njk }
       - { name: title, label: Cím, type: string }
       - { name: alcim, label: Alcím, type: string }
+      - { name: leiras, label: "Keresőknek szóló leírás (1-2 mondat)", type: string }
       - { name: body, label: Szöveg, type: rich-text }
 
   - name: galeria
@@ -84,6 +85,7 @@ content:
     format: json
     fields:
       - { name: nev, label: Oldal neve, type: string }
+      - { name: url, label: "Oldal címe (domain, pl. https://pecer.hu)", type: string }
       - { name: szlogen, label: Szlogen (főoldali cím), type: string }
       - { name: leiras, label: Leírás (keresőknek), type: text }
       - { name: email, label: E-mail, type: string }
@@ -91,6 +93,8 @@ content:
       - { name: facebook, label: Facebook oldal címe, type: string }
       - { name: cim, label: Cím / helyszín, type: string }
       - { name: terkep_kereses, label: Térképes keresőszó, type: string }
+      - { name: kereszt_lat, label: Kereszt szélesség, type: number }
+      - { name: kereszt_lon, label: Kereszt hosszúság, type: number }
 
   - name: megjelenesek
     label: Rólunk írták (sajtó)
