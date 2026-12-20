@@ -16,6 +16,24 @@ export default function (eleventyConfig) {
     },
   });
 
+  // Forráshivatkozások: a szövegben írt [3] vagy [9] [11] jelölésből felső indexes,
+  // a forráslistára ugró link lesz; a „Források” lista elemei azonosítót kapnak.
+  eleventyConfig.addTransform("hivatkozasok", function (content) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return content;
+    const i = content.indexOf("<h2>Források</h2>");
+    if (i < 0) return content;
+    let eleje = content.slice(0, i);
+    let vege = content.slice(i);
+    eleje = eleje.replace(/(?:\s*\[\d+\])+/g, (m) => {
+      const szamok = m.match(/\d+/g);
+      return '<sup class="hiv">' + szamok.map((n) => `<a href="#forras-${n}" title="Forrás: ${n}.">${n}</a>`).join(", ") + "</sup>";
+    });
+    let n = 0;
+    vege = vege.replace(/(<h2>Források<\/h2>\s*<ol>)([\s\S]*?)(<\/ol>)/, (all, a, lista, z) =>
+      a + lista.replace(/<li>/g, () => `<li id="forras-${++n}">`) + z);
+    return eleje + vege;
+  });
+
   eleventyConfig.addPassthroughCopy("src/css");
   eleventyConfig.addPassthroughCopy("src/fonts");
   eleventyConfig.addPassthroughCopy("src/img");

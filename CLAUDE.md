@@ -17,6 +17,7 @@ Képek: `src/img/esemenyek/<nev>/` vagy `src/img/galeria/`, 1200-1600 px széles
 
 ## Szabályok
 
+- Forráshivatkozás a szövegben: `[3]` vagy `[9] [11]` alakban, a „## Források” számozott listájára; építéskor felső indexes link lesz belőle.
 - Ne találj ki tényeket a Pecér történetéről. Ami nincs forrással alátámasztva, azt `<span class="ellenorizendo">…</span>` jelöléssel írd, a kitalált példatartalmat `minta: true`-val.
 - A Facebook-csoport zárt, ne linkeld és ne emeld ki, legfeljebb említsd meg. Kapcsolat: a `site.email` cím.
 - Mások személyes adatait (telefonszám, cím) csak akkor tedd ki, ha a felhasználó kifejezetten kéri.

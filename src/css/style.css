@@ -116,3 +116,9 @@ article.szoveg { padding: 1rem 0 3rem; }
 @media (max-width: 560px) { .kep-jobb { float: none; width: 100%; margin: 1rem 0; } }
 
 .bevezeto-tortenet { max-width: 760px; padding: 1rem 0 0; }
+/* Forráshivatkozások */
+sup.hiv { font-size: .68em; line-height: 0; margin-left: .1em; font-weight: 600; }
+sup.hiv a { text-decoration: none; color: var(--bor, #7b2d3b); }
+sup.hiv a:hover { text-decoration: underline; }
+li[id^="forras-"]:target { background: #f6e7c8; border-radius: 4px; }
+html { scroll-padding-top: 5rem; }
