@@ -1,10 +1,23 @@
 import { HtmlBasePlugin } from "@11ty/eleventy";
+import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
 
 export default function (eleventyConfig) {
   // A GitHub Pages alútvonal (pl. /pecer/) automatikus kezelése minden linkben.
   eleventyConfig.addPlugin(HtmlBasePlugin);
 
+  // A képekből építéskor kisebb WebP és JPG változatok készülnek, méretmegadással.
+  eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
+    formats: ["webp", "jpeg"],
+    widths: [480, 900, 1400],
+    urlPath: "/img/opt/",
+    outputDir: "_site/img/opt/",
+    htmlOptions: {
+      imgAttributes: { loading: "lazy", decoding: "async", sizes: "(max-width: 960px) 100vw, 960px" },
+    },
+  });
+
   eleventyConfig.addPassthroughCopy("src/css");
+  eleventyConfig.addPassthroughCopy("src/fonts");
   eleventyConfig.addPassthroughCopy("src/img");
 
   // Hagyományos események: évközi sorrend szerint

@@ -22,7 +22,7 @@ A telek- és pincetulajdonosoknak van egy zárt Facebook-csoportjuk is, ahol a v
 ## Megközelítés
 
 <figure class="kep-jobb">
-  <img src="/img/galeria/kereszt-telen.jpg" alt="Fakereszt a havas völgyben, rajta az „Isten óvd a Pecért” felirat" width="1200" height="1604" loading="lazy">
+  <img src="/img/galeria/kereszt-telen.jpg" alt="Fakereszt a havas völgyben, rajta az „Isten óvd a Pecért” felirat" width="1200" height="1604" loading="lazy" sizes="(max-width: 700px) 100vw, 360px">
   <figcaption>A kereszt télen</figcaption>
 </figure>
 

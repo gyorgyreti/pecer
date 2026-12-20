@@ -9,13 +9,13 @@ layout: layouts/base.njk
   </div>
 </section>
 <article class="keret szoveg">
-  {% if borito %}<img class="borito" src="{{ borito }}" alt="{{ title }}">{% endif %}
+  {% if borito %}<img class="borito" src="{{ borito }}" alt="{{ title }}" loading="eager" fetchpriority="high">{% endif %}
   {{ content | safe }}
   {% if kepek and kepek.length %}
   <h2>Képek</h2>
   <div class="galeria">
     {% for k in kepek %}
-    <figure><a href="{{ k.kep }}"><img src="{{ k.kep }}" alt="{{ k.felirat or title }}" loading="lazy"></a>{% if k.felirat %}<figcaption>{{ k.felirat }}</figcaption>{% endif %}</figure>
+    <figure><a href="{{ k.kep }}"><img src="{{ k.kep }}" alt="{{ k.felirat or title }}" loading="lazy" sizes="(max-width: 700px) 50vw, 320px"></a>{% if k.felirat %}<figcaption>{{ k.felirat }}</figcaption>{% endif %}</figure>
     {% endfor %}
   </div>
   {% endif %}

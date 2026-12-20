@@ -33,16 +33,14 @@
   </script>
   {%- endif %}
   <link rel="icon" href="/img/favicon.svg?v=2" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/fonts.css">
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
   <a class="ugras" href="#tartalom">Ugrás a tartalomra</a>
   <header class="fejlec">
     <div class="keret fejlec-belso">
-      <a class="logo" href="/"><img src="/img/cimer.svg" alt="" width="38" height="46"> {{ site.nev }}</a>
+      <a class="logo" href="/"><img eleventy:ignore src="/img/cimer.svg" alt="" width="38" height="46"> {{ site.nev }}</a>
       <input type="checkbox" id="menu-kapcsolo" class="menu-kapcsolo" aria-label="Menü">
       <label for="menu-kapcsolo" class="menu-gomb" aria-hidden="true"><span></span><span></span><span></span></label>
       <nav aria-label="Fő menü">

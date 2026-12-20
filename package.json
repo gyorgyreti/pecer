@@ -9,6 +9,9 @@
     "build": "eleventy"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.8"
+    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy-img": "^7.1.1",
+    "@fontsource/fraunces": "^5.3.2",
+    "@fontsource/source-sans-3": "^5.3.2"
   }
 }

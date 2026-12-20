@@ -12,10 +12,10 @@ leiras: "Fotók a diósgyőri Pecér-völgyből: a kereszt az évszakok során, 
 <section class="keret">
   <div class="galeria">
   {% for k in galeria.kepek %}
-    <figure><a href="{{ k.kep }}"><img src="{{ k.kep }}" alt="{{ k.felirat }}" loading="lazy"></a>{% if k.felirat %}<figcaption>{{ k.felirat }}</figcaption>{% endif %}</figure>
+    <figure><a href="{{ k.kep }}"><img src="{{ k.kep }}" alt="{{ k.felirat }}" loading="lazy" sizes="(max-width: 700px) 50vw, 320px"></a>{% if k.felirat %}<figcaption>{{ k.felirat }}</figcaption>{% endif %}</figure>
   {% endfor %}
   {% for r in collections.esemenyek | concat(collections.meghivok) %}{% for k in r.data.kepek %}
-    <figure><a href="{{ k.kep }}"><img src="{{ k.kep }}" alt="{{ k.felirat or r.data.title }}" loading="lazy"></a><figcaption>{{ k.felirat or r.data.title }} · <a href="{{ r.url }}">{{ r.data.title }}</a></figcaption></figure>
+    <figure><a href="{{ k.kep }}"><img src="{{ k.kep }}" alt="{{ k.felirat or r.data.title }}" loading="lazy" sizes="(max-width: 700px) 50vw, 320px"></a><figcaption>{{ k.felirat or r.data.title }} · <a href="{{ r.url }}">{{ r.data.title }}</a></figcaption></figure>
   {% endfor %}{% endfor %}
   </div>
 </section>
